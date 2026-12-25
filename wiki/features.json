@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "tel_despawn_fixer:despawn_tool",
+      "slug": "despawn-tool",
+      "name": "Despawn Tool",
+      "kind": "item",
+      "aliases": [],
+      "nativeIds": [
+        "tel_despawn_fixer:despawn_tool"
+      ],
+      "obtaining": [
+        {
+          "id": "tel_despawn_fixer:despawn_tool/obtain",
+          "kind": "crafting",
+          "related": [],
+          "text": "Craft it at a crafting table: Planks, an Ink Sac and Planks on top, Planks, a Bone and Planks below. Any kind of planks works."
+        }
+      ],
+      "relations": [],
+      "evidence": [
+        {
+          "path": "despawn_fixer_bp/items/despawn_tool.json",
+          "sha256": "b74f1d83fca9d34af1e43fd5fcb3d049affea65ba59dc6ae72dfee1529f9be7e"
+        },
+        {
+          "path": "despawn_fixer_bp/recipes/despawn_tool.json",
+          "sha256": "c4df8fb92416a6d65259ef42aa77b7a0492652257d3b0eb1a9f7b215d1030434"
+        }
+      ]
+    }
+  ],
+  "exclusions": []
+}

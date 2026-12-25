@@ -1,0 +1,70 @@
+[
+  {
+    "featureId": "tel_despawn_fixer:despawn_tool",
+    "id": "tel_despawn_fixer:despawn_tool/rules",
+    "evidence": [
+      {
+        "path": "despawn_fixer_bp/scripts/rules.js",
+        "sha256": "923ff65b5577b49da016116d67f56f63b6e7c8f11eb7d1878d0ab261593cb413"
+      },
+      {
+        "path": "despawn_fixer_bp/scripts/scanner.js",
+        "sha256": "8b44a64763cce54dd38aca88cb5b87637c561c6e7aed51a04dd91693070ad6f9"
+      }
+    ],
+    "text": "Mobs of a switched-on kind despawn like vanilla mobs: at once when they are more than 128 blocks from every player, and now and then once they have been more than 32 blocks away for 30 seconds. Despawned mobs drop nothing. Named, tamed and leashed mobs, and mobs riding or being ridden, always stay."
+  },
+  {
+    "featureId": "tel_despawn_fixer:despawn_tool",
+    "id": "tel_despawn_fixer:despawn_tool/find",
+    "evidence": [
+      {
+        "path": "despawn_fixer_bp/scripts/rules.js",
+        "sha256": "923ff65b5577b49da016116d67f56f63b6e7c8f11eb7d1878d0ab261593cb413"
+      },
+      {
+        "path": "despawn_fixer_bp/scripts/scanner.js",
+        "sha256": "8b44a64763cce54dd38aca88cb5b87637c561c6e7aed51a04dd91693070ad6f9"
+      },
+      {
+        "path": "despawn_fixer_bp/scripts/store.js",
+        "sha256": "5c7719fdf7ec711ab434c5c4a946028c70d1b9546fd1939292f97fd989a75f8d"
+      }
+    ],
+    "text": "Despawn Fixer watches loaded mobs from other add-ons. A kind of mob is listed when one stays more than 128 blocks from every player, or stays 32 to 128 blocks away for 5 minutes, where a vanilla mob would have despawned. Operators get a chat message the first time a kind is listed."
+  },
+  {
+    "featureId": "tel_despawn_fixer:despawn_tool",
+    "id": "tel_despawn_fixer:despawn_tool/menu",
+    "evidence": [
+      {
+        "path": "despawn_fixer_bp/scripts/main.js",
+        "sha256": "a4ba012122b95ceefda14ee3207c807cbe7da89af5cf561e62917608acceec79"
+      },
+      {
+        "path": "despawn_fixer_bp/scripts/menu.js",
+        "sha256": "ab3fa002fea9c9aae7f2000bede637e7f6a9f19d9e759049900d0c836fef1e65"
+      },
+      {
+        "path": "despawn_fixer_bp/items/despawn_tool.json",
+        "sha256": "b74f1d83fca9d34af1e43fd5fcb3d049affea65ba59dc6ae72dfee1529f9be7e"
+      }
+    ],
+    "text": "Use the Despawn Tool to open the list: one switch per listed kind of mob, with the add-on it comes from. Switch a kind on and press Save to make it despawn like vanilla mobs. Only operators can change the list."
+  },
+  {
+    "featureId": "tel_despawn_fixer:despawn_tool",
+    "id": "tel_despawn_fixer:despawn_tool/known",
+    "evidence": [
+      {
+        "path": "despawn_fixer_bp/scripts/known.js",
+        "sha256": "037fb15e96d08b519cb2c64d786cf949837a13da169e130824f6eca80aa79351"
+      },
+      {
+        "path": "despawn_fixer_bp/scripts/store.js",
+        "sha256": "5c7719fdf7ec711ab434c5c4a946028c70d1b9546fd1939292f97fd989a75f8d"
+      }
+    ],
+    "text": "Listed mobs from Towers & Dungeons start switched on. Mobs from other add-ons start switched off until you switch them on."
+  }
+]

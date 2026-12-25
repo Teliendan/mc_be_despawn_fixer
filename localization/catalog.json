@@ -1,0 +1,924 @@
+{
+  "version": 1,
+  "locales": [
+    "en_US",
+    "cs_CZ",
+    "es_ES",
+    "es_MX",
+    "pt_PT",
+    "pt_BR",
+    "de_DE",
+    "fr_FR",
+    "pl_PL"
+  ],
+  "policy": "Preserve mod brands. Target text is AI draft until reviewed.",
+  "packs": {
+    "despawn_fixer_bp": {
+      "kind": "behavior",
+      "entries": {
+        "pack.name": {
+          "source": "Despawn Fixer — Behavior Pack",
+          "context": {
+            "meaning": "Pack label for Despawn Fixer. Preserve the brand.",
+            "location": "Pack selection screen",
+            "trigger": "Viewing this pack",
+            "tone": "Concise UI",
+            "grammar": "Standalone pack label",
+            "constraints": "Preserve brand spelling"
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Despawn Fixer — Balíček chování",
+              "based_on": "14b8a0cbf49441330e2bff2369f850c8fc3ad2ecbf4813d1cf4ea23a6ea38da3",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Despawn Fixer — Paquete de comportamiento",
+              "based_on": "14b8a0cbf49441330e2bff2369f850c8fc3ad2ecbf4813d1cf4ea23a6ea38da3",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Despawn Fixer — Paquete de comportamiento",
+              "based_on": "14b8a0cbf49441330e2bff2369f850c8fc3ad2ecbf4813d1cf4ea23a6ea38da3",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Despawn Fixer — Pacote de comportamento",
+              "based_on": "14b8a0cbf49441330e2bff2369f850c8fc3ad2ecbf4813d1cf4ea23a6ea38da3",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Despawn Fixer — Pacote de comportamento",
+              "based_on": "14b8a0cbf49441330e2bff2369f850c8fc3ad2ecbf4813d1cf4ea23a6ea38da3",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Despawn Fixer — Verhaltenspaket",
+              "based_on": "14b8a0cbf49441330e2bff2369f850c8fc3ad2ecbf4813d1cf4ea23a6ea38da3",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Despawn Fixer — Pack de comportement",
+              "based_on": "14b8a0cbf49441330e2bff2369f850c8fc3ad2ecbf4813d1cf4ea23a6ea38da3",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Despawn Fixer — Pakiet zachowań",
+              "based_on": "14b8a0cbf49441330e2bff2369f850c8fc3ad2ecbf4813d1cf4ea23a6ea38da3",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "pack.description": {
+          "source": "Updates & wiki: teliendan.com · Despawn Fixer — Behavior Pack",
+          "context": {
+            "meaning": "Pack label for Despawn Fixer. Preserve the brand. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.",
+            "location": "Pack selection screen",
+            "trigger": "Viewing this pack",
+            "tone": "Concise UI",
+            "grammar": "Standalone pack label",
+            "constraints": "Preserve brand spelling"
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Aktualizace a wiki: teliendan.com · Despawn Fixer — Balíček chování",
+              "based_on": "64cbe260d7286a4ffe8ed6fd38e529f465b5b264681823a6413302d807e4e03e",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Actualizaciones y wiki: teliendan.com · Despawn Fixer — Paquete de comportamiento",
+              "based_on": "64cbe260d7286a4ffe8ed6fd38e529f465b5b264681823a6413302d807e4e03e",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Actualizaciones y wiki: teliendan.com · Despawn Fixer — Paquete de comportamiento",
+              "based_on": "64cbe260d7286a4ffe8ed6fd38e529f465b5b264681823a6413302d807e4e03e",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Atualizações e wiki: teliendan.com · Despawn Fixer — Pacote de comportamento",
+              "based_on": "64cbe260d7286a4ffe8ed6fd38e529f465b5b264681823a6413302d807e4e03e",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Atualizações e wiki: teliendan.com · Despawn Fixer — Pacote de comportamento",
+              "based_on": "64cbe260d7286a4ffe8ed6fd38e529f465b5b264681823a6413302d807e4e03e",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Updates und Wiki: teliendan.com · Despawn Fixer — Verhaltenspaket",
+              "based_on": "64cbe260d7286a4ffe8ed6fd38e529f465b5b264681823a6413302d807e4e03e",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Mises à jour et wiki : teliendan.com · Despawn Fixer — Pack de comportement",
+              "based_on": "64cbe260d7286a4ffe8ed6fd38e529f465b5b264681823a6413302d807e4e03e",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Aktualizacje i wiki: teliendan.com · Despawn Fixer — Pakiet zachowań",
+              "based_on": "64cbe260d7286a4ffe8ed6fd38e529f465b5b264681823a6413302d807e4e03e",
+              "status": "ai-draft"
+            }
+          }
+        }
+      }
+    },
+    "despawn_fixer_rp": {
+      "kind": "resource",
+      "entries": {
+        "pack.name": {
+          "source": "Despawn Fixer — Resource Pack",
+          "context": {
+            "meaning": "Pack label for Despawn Fixer. Preserve the brand.",
+            "location": "Pack selection screen",
+            "trigger": "Viewing this pack",
+            "tone": "Concise UI",
+            "grammar": "Standalone pack label",
+            "constraints": "Preserve brand spelling"
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Despawn Fixer — Balíček zdrojů",
+              "based_on": "038cf95977fff83731dbc73ee1396ac53a0b9dd0f7bc9bfdb7faa5a311f5fc6b",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Despawn Fixer — Paquete de recursos",
+              "based_on": "038cf95977fff83731dbc73ee1396ac53a0b9dd0f7bc9bfdb7faa5a311f5fc6b",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Despawn Fixer — Paquete de recursos",
+              "based_on": "038cf95977fff83731dbc73ee1396ac53a0b9dd0f7bc9bfdb7faa5a311f5fc6b",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Despawn Fixer — Pacote de recursos",
+              "based_on": "038cf95977fff83731dbc73ee1396ac53a0b9dd0f7bc9bfdb7faa5a311f5fc6b",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Despawn Fixer — Pacote de recursos",
+              "based_on": "038cf95977fff83731dbc73ee1396ac53a0b9dd0f7bc9bfdb7faa5a311f5fc6b",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Despawn Fixer — Ressourcenpaket",
+              "based_on": "038cf95977fff83731dbc73ee1396ac53a0b9dd0f7bc9bfdb7faa5a311f5fc6b",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Despawn Fixer — Pack de ressources",
+              "based_on": "038cf95977fff83731dbc73ee1396ac53a0b9dd0f7bc9bfdb7faa5a311f5fc6b",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Despawn Fixer — Pakiet zasobów",
+              "based_on": "038cf95977fff83731dbc73ee1396ac53a0b9dd0f7bc9bfdb7faa5a311f5fc6b",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "pack.description": {
+          "source": "Updates & wiki: teliendan.com · Despawn Fixer — Resource Pack",
+          "context": {
+            "meaning": "Pack label for Despawn Fixer. Preserve the brand. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.",
+            "location": "Pack selection screen",
+            "trigger": "Viewing this pack",
+            "tone": "Concise UI",
+            "grammar": "Standalone pack label",
+            "constraints": "Preserve brand spelling"
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Aktualizace a wiki: teliendan.com · Despawn Fixer — Balíček zdrojů",
+              "based_on": "5e124708d9060f6ab9a16ac9463cbfa92ac05fb09ccb98b137559bb632f64afd",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Actualizaciones y wiki: teliendan.com · Despawn Fixer — Paquete de recursos",
+              "based_on": "5e124708d9060f6ab9a16ac9463cbfa92ac05fb09ccb98b137559bb632f64afd",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Actualizaciones y wiki: teliendan.com · Despawn Fixer — Paquete de recursos",
+              "based_on": "5e124708d9060f6ab9a16ac9463cbfa92ac05fb09ccb98b137559bb632f64afd",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Atualizações e wiki: teliendan.com · Despawn Fixer — Pacote de recursos",
+              "based_on": "5e124708d9060f6ab9a16ac9463cbfa92ac05fb09ccb98b137559bb632f64afd",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Atualizações e wiki: teliendan.com · Despawn Fixer — Pacote de recursos",
+              "based_on": "5e124708d9060f6ab9a16ac9463cbfa92ac05fb09ccb98b137559bb632f64afd",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Updates und Wiki: teliendan.com · Despawn Fixer — Ressourcenpaket",
+              "based_on": "5e124708d9060f6ab9a16ac9463cbfa92ac05fb09ccb98b137559bb632f64afd",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Mises à jour et wiki : teliendan.com · Despawn Fixer — Pack de ressources",
+              "based_on": "5e124708d9060f6ab9a16ac9463cbfa92ac05fb09ccb98b137559bb632f64afd",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Aktualizacje i wiki: teliendan.com · Despawn Fixer — Pakiet zasobów",
+              "based_on": "5e124708d9060f6ab9a16ac9463cbfa92ac05fb09ccb98b137559bb632f64afd",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "item.tel_despawn_fixer:despawn_tool": {
+          "source": "Despawn Tool",
+          "context": {
+            "meaning": "Item name of a wooden talking board that opens the menu choosing which add-on mobs despawn.",
+            "location": "Item name, inventory and tooltip",
+            "trigger": "Hovering or holding the item",
+            "tone": "Item name",
+            "grammar": "Noun phrase, item name casing of the locale",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Nástroj na mizení stvoření",
+              "based_on": "3b8ac9789b621c786c45791cef34487897fe44d7a0a24a03d89d22de90fb46db",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Herramienta de desaparición",
+              "based_on": "3b8ac9789b621c786c45791cef34487897fe44d7a0a24a03d89d22de90fb46db",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Herramienta de desaparición",
+              "based_on": "3b8ac9789b621c786c45791cef34487897fe44d7a0a24a03d89d22de90fb46db",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Ferramenta de Desaparecimento",
+              "based_on": "3b8ac9789b621c786c45791cef34487897fe44d7a0a24a03d89d22de90fb46db",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Ferramenta de Desaparecimento",
+              "based_on": "3b8ac9789b621c786c45791cef34487897fe44d7a0a24a03d89d22de90fb46db",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Despawn-Werkzeug",
+              "based_on": "3b8ac9789b621c786c45791cef34487897fe44d7a0a24a03d89d22de90fb46db",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Outil de disparition",
+              "based_on": "3b8ac9789b621c786c45791cef34487897fe44d7a0a24a03d89d22de90fb46db",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Narzędzie znikania mobów",
+              "based_on": "3b8ac9789b621c786c45791cef34487897fe44d7a0a24a03d89d22de90fb46db",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.title": {
+          "source": "Despawn Tool",
+          "context": {
+            "meaning": "Title of the menu opened by the Despawn Tool; same words as the item name.",
+            "location": "Form title",
+            "trigger": "Using the Despawn Tool",
+            "tone": "Concise UI",
+            "grammar": "Title",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Nástroj na mizení stvoření",
+              "based_on": "fecbb8afd4c592af8d71e3fca1c37fef730598d56f5cb952b589a35f855d2539",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Herramienta de desaparición",
+              "based_on": "fecbb8afd4c592af8d71e3fca1c37fef730598d56f5cb952b589a35f855d2539",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Herramienta de desaparición",
+              "based_on": "fecbb8afd4c592af8d71e3fca1c37fef730598d56f5cb952b589a35f855d2539",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Ferramenta de Desaparecimento",
+              "based_on": "fecbb8afd4c592af8d71e3fca1c37fef730598d56f5cb952b589a35f855d2539",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Ferramenta de Desaparecimento",
+              "based_on": "fecbb8afd4c592af8d71e3fca1c37fef730598d56f5cb952b589a35f855d2539",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Despawn-Werkzeug",
+              "based_on": "fecbb8afd4c592af8d71e3fca1c37fef730598d56f5cb952b589a35f855d2539",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Outil de disparition",
+              "based_on": "fecbb8afd4c592af8d71e3fca1c37fef730598d56f5cb952b589a35f855d2539",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Narzędzie znikania mobów",
+              "based_on": "fecbb8afd4c592af8d71e3fca1c37fef730598d56f5cb952b589a35f855d2539",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.chat.flagged_on": {
+          "source": "§eDespawn Fixer:§r %s (%s) was not despawning. It now follows the vanilla despawn rules; change this with the Despawn Tool.",
+          "context": {
+            "meaning": "An add-on mob type was found staying where vanilla mobs despawn; it belongs to an add-on known for this, so the mod switched vanilla despawning on for it.",
+            "location": "Chat, operators only",
+            "trigger": "First time a mob type is flagged",
+            "tone": "Plain informative chat",
+            "grammar": "Two sentences; 'vanilla' = the unmodded game",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [
+            {
+              "name": "mob_name",
+              "type": "string",
+              "meaning": "mob_name: the add-on mob's own translated name, e.g. Snow Wraith"
+            },
+            {
+              "name": "addon_name",
+              "type": "string",
+              "meaning": "addon_name: the add-on's brand name or namespace, e.g. Towers & Dungeons; never translated"
+            }
+          ],
+          "translations": {
+            "cs_CZ": {
+              "text": "§eDespawn Fixer:§r Stvoření %s (%s) dosud nemizelo. Teď mizí jako stvoření ze základní hry; změnit to můžete Nástrojem na mizení stvoření.",
+              "based_on": "c94e7b4081754e3c466dd7fd3d1f0fd531325614fc9b5800cee7067443a9046d",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "§eDespawn Fixer:§r la criatura %s (%s) no desaparecía. Ahora sigue las reglas de desaparición de Vanilla; puedes cambiarlo con la Herramienta de desaparición.",
+              "based_on": "c94e7b4081754e3c466dd7fd3d1f0fd531325614fc9b5800cee7067443a9046d",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "§eDespawn Fixer:§r la criatura %s (%s) no desaparecía. Ahora sigue las reglas de desaparición de Vanilla; puedes cambiarlo con la Herramienta de desaparición.",
+              "based_on": "c94e7b4081754e3c466dd7fd3d1f0fd531325614fc9b5800cee7067443a9046d",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "§eDespawn Fixer:§r a criatura %s (%s) não desaparecia. Agora segue as regras de desaparecimento do Vanilla; podes mudar isto com a Ferramenta de Desaparecimento.",
+              "based_on": "c94e7b4081754e3c466dd7fd3d1f0fd531325614fc9b5800cee7067443a9046d",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "§eDespawn Fixer:§r a criatura %s (%s) não desaparecia. Agora ela segue as regras de desaparecimento do Vanilla; você pode mudar isso com a Ferramenta de Desaparecimento.",
+              "based_on": "c94e7b4081754e3c466dd7fd3d1f0fd531325614fc9b5800cee7067443a9046d",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "§eDespawn Fixer:§r Die Kreatur %s (%s) ist bisher nicht verschwunden. Ab jetzt gelten für sie die Despawn-Regeln von Vanilla; ändern kannst du das mit dem Despawn-Werkzeug.",
+              "based_on": "c94e7b4081754e3c466dd7fd3d1f0fd531325614fc9b5800cee7067443a9046d",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "§eDespawn Fixer :§r la créature %s (%s) ne disparaissait pas. Elle suit maintenant les règles de disparition de Vanilla ; modifiez cela avec l'Outil de disparition.",
+              "based_on": "c94e7b4081754e3c466dd7fd3d1f0fd531325614fc9b5800cee7067443a9046d",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "§eDespawn Fixer:§r mob %s (%s) dotąd nie znikał. Teraz znika według zasad z Vanilli; możesz to zmienić Narzędziem znikania mobów.",
+              "based_on": "c94e7b4081754e3c466dd7fd3d1f0fd531325614fc9b5800cee7067443a9046d",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.chat.flagged_off": {
+          "source": "§eDespawn Fixer:§r %s (%s) does not despawn. To make it despawn like vanilla mobs, switch it on with the Despawn Tool.",
+          "context": {
+            "meaning": "An add-on mob type was found staying where vanilla mobs despawn; nothing was changed, the operator can switch despawning on in the menu.",
+            "location": "Chat, operators only",
+            "trigger": "First time a mob type is flagged",
+            "tone": "Plain informative chat",
+            "grammar": "Two sentences",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [
+            {
+              "name": "mob_name",
+              "type": "string",
+              "meaning": "mob_name: the add-on mob's own translated name, e.g. Snow Wraith"
+            },
+            {
+              "name": "addon_name",
+              "type": "string",
+              "meaning": "addon_name: the add-on's brand name or namespace, e.g. Towers & Dungeons; never translated"
+            }
+          ],
+          "translations": {
+            "cs_CZ": {
+              "text": "§eDespawn Fixer:§r Stvoření %s (%s) nemizí. Aby mizelo jako stvoření ze základní hry, zapněte ho Nástrojem na mizení stvoření.",
+              "based_on": "e43abcf9c8305fef5fc670c222a3a05c32d55872f56f69fb46e10270094fdf67",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "§eDespawn Fixer:§r la criatura %s (%s) no desaparece. Para que desaparezca como las criaturas de Vanilla, actívala con la Herramienta de desaparición.",
+              "based_on": "e43abcf9c8305fef5fc670c222a3a05c32d55872f56f69fb46e10270094fdf67",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "§eDespawn Fixer:§r la criatura %s (%s) no desaparece. Para que desaparezca como las criaturas de Vanilla, actívala con la Herramienta de desaparición.",
+              "based_on": "e43abcf9c8305fef5fc670c222a3a05c32d55872f56f69fb46e10270094fdf67",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "§eDespawn Fixer:§r a criatura %s (%s) não desaparece. Para que desapareça como as criaturas do Vanilla, ativa-a com a Ferramenta de Desaparecimento.",
+              "based_on": "e43abcf9c8305fef5fc670c222a3a05c32d55872f56f69fb46e10270094fdf67",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "§eDespawn Fixer:§r a criatura %s (%s) não desaparece. Para ela desaparecer como as criaturas do Vanilla, ative-a na Ferramenta de Desaparecimento.",
+              "based_on": "e43abcf9c8305fef5fc670c222a3a05c32d55872f56f69fb46e10270094fdf67",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "§eDespawn Fixer:§r Die Kreatur %s (%s) verschwindet nicht. Damit sie wie Vanilla-Kreaturen verschwindet, schalte sie mit dem Despawn-Werkzeug ein.",
+              "based_on": "e43abcf9c8305fef5fc670c222a3a05c32d55872f56f69fb46e10270094fdf67",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "§eDespawn Fixer :§r la créature %s (%s) ne disparaît pas. Pour qu'elle disparaisse comme les créatures de Vanilla, activez-la avec l'Outil de disparition.",
+              "based_on": "e43abcf9c8305fef5fc670c222a3a05c32d55872f56f69fb46e10270094fdf67",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "§eDespawn Fixer:§r mob %s (%s) nie znika. Aby znikał jak moby z Vanilli, włącz go Narzędziem znikania mobów.",
+              "based_on": "e43abcf9c8305fef5fc670c222a3a05c32d55872f56f69fb46e10270094fdf67",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.chat.operators_only": {
+          "source": "Only operators can change which mobs despawn.",
+          "context": {
+            "meaning": "Refusal when a non-operator uses the Despawn Tool.",
+            "location": "Chat",
+            "trigger": "Non-operator uses the item",
+            "tone": "Short refusal",
+            "grammar": "One sentence",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Mizení stvoření mohou nastavovat jen operátoři.",
+              "based_on": "f42fb02f9be3250756a3c48852d55b752e8e92365ad3931be022e1b681765c94",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Solo los operadores pueden elegir qué criaturas desaparecen.",
+              "based_on": "f42fb02f9be3250756a3c48852d55b752e8e92365ad3931be022e1b681765c94",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Solo los operadores pueden elegir qué criaturas desaparecen.",
+              "based_on": "f42fb02f9be3250756a3c48852d55b752e8e92365ad3931be022e1b681765c94",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Só os operadores podem escolher que criaturas desaparecem.",
+              "based_on": "f42fb02f9be3250756a3c48852d55b752e8e92365ad3931be022e1b681765c94",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Somente operadores podem escolher quais criaturas desaparecem.",
+              "based_on": "f42fb02f9be3250756a3c48852d55b752e8e92365ad3931be022e1b681765c94",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Nur Operatoren können einstellen, welche Kreaturen verschwinden.",
+              "based_on": "f42fb02f9be3250756a3c48852d55b752e8e92365ad3931be022e1b681765c94",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Seuls les opérateurs peuvent choisir quelles créatures disparaissent.",
+              "based_on": "f42fb02f9be3250756a3c48852d55b752e8e92365ad3931be022e1b681765c94",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Tylko operatorzy mogą wybierać, które moby znikają.",
+              "based_on": "f42fb02f9be3250756a3c48852d55b752e8e92365ad3931be022e1b681765c94",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.intro": {
+          "source": "These add-on mobs stayed where vanilla mobs would despawn. Switched on, they despawn by the vanilla rules: at once beyond 128 blocks from every player, now and then beyond 32. Named, tamed and leashed mobs always stay.",
+          "context": {
+            "meaning": "Explanation at the top of the menu above the switches.",
+            "location": "Form label",
+            "trigger": "Opening the menu",
+            "tone": "Clear, friendly UI",
+            "grammar": "Short paragraph",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Tato stvoření z doplňků zůstávala tam, kde by stvoření ze základní hry zmizela. Když je zapnete, mizí podle pravidel základní hry: hned dál než 128 bloků od všech hráčů a občas dál než 32. Pojmenovaná, ochočená a uvázaná stvoření zůstávají vždy.",
+              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Estas criaturas de complementos se quedaron donde las criaturas de Vanilla habrían desaparecido. Si las activas, desaparecen según las reglas de Vanilla: al instante a más de 128 bloques de todos los jugadores y de vez en cuando a más de 32. Las criaturas con nombre, domesticadas o atadas con correa se quedan siempre.",
+              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Estas criaturas de complementos se quedaron donde las criaturas de Vanilla habrían desaparecido. Si las activas, desaparecen según las reglas de Vanilla: al instante a más de 128 bloques de todos los jugadores y de vez en cuando a más de 32. Las criaturas con nombre, domesticadas o atadas con correa se quedan siempre.",
+              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Estas criaturas de add-ons ficaram onde as criaturas do Vanilla teriam desaparecido. Se as ativares, desaparecem segundo as regras do Vanilla: logo a mais de 128 blocos de todos os jogadores e de vez em quando a mais de 32. As criaturas com nome, domesticadas ou presas por trela ficam sempre.",
+              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Estas criaturas de add-ons ficaram onde as criaturas do Vanilla teriam desaparecido. Se você ativá-las, elas desaparecem pelas regras do Vanilla: na hora a mais de 128 blocos de todos os jogadores e de vez em quando a mais de 32. Criaturas com nome, domesticadas ou presas na guia ficam sempre.",
+              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Diese Kreaturen aus Add-ons sind geblieben, wo Vanilla-Kreaturen verschwunden wären. Eingeschaltet verschwinden sie nach den Vanilla-Regeln: sofort weiter als 128 Blöcke von allen Spielern entfernt, ab und zu schon ab 32. Benannte, gezähmte und angeleinte Kreaturen bleiben immer.",
+              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Ces créatures d'add-ons sont restées là où les créatures de Vanilla auraient disparu. Activées, elles disparaissent selon les règles de Vanilla : aussitôt à plus de 128 blocs de tous les joueurs, et de temps en temps à plus de 32. Les créatures nommées, apprivoisées ou tenues en laisse restent toujours.",
+              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Te moby z dodatków zostawały tam, gdzie moby z Vanilli by zniknęły. Po włączeniu znikają według zasad z Vanilli: od razu dalej niż 128 bloków od wszystkich graczy i od czasu do czasu dalej niż 32. Nazwane, oswojone i uwiązane na smyczy moby zostają zawsze.",
+              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.mob": {
+          "source": "%s (%s)",
+          "context": {
+            "meaning": "Switch label: mob name and the add-on it comes from.",
+            "location": "Form toggle label",
+            "trigger": "Opening the menu",
+            "tone": "Label",
+            "grammar": "Name followed by add-on in brackets",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [
+            {
+              "name": "mob_name",
+              "type": "string",
+              "meaning": "mob_name: the add-on mob's own translated name, e.g. Snow Wraith"
+            },
+            {
+              "name": "addon_name",
+              "type": "string",
+              "meaning": "addon_name: the add-on's brand name or namespace, e.g. Towers & Dungeons; never translated"
+            }
+          ],
+          "translations": {
+            "cs_CZ": {
+              "text": "%s (%s)",
+              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "%s (%s)",
+              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "%s (%s)",
+              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "%s (%s)",
+              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "%s (%s)",
+              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "%s (%s)",
+              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "%s (%s)",
+              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "%s (%s)",
+              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.why_far": {
+          "source": "Seen more than 128 blocks from every player.",
+          "context": {
+            "meaning": "Tooltip: why this mob type was listed.",
+            "location": "Toggle tooltip",
+            "trigger": "Hovering the switch",
+            "tone": "Short fact",
+            "grammar": "Sentence without subject or with the mob as subject",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Viděno dál než 128 bloků od všech hráčů.",
+              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Vista a más de 128 bloques de todos los jugadores.",
+              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Vista a más de 128 bloques de todos los jugadores.",
+              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Vista a mais de 128 blocos de todos os jogadores.",
+              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Vista a mais de 128 blocos de todos os jogadores.",
+              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Mehr als 128 Blöcke von allen Spielern entfernt gesehen.",
+              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Vue à plus de 128 blocs de tous les joueurs.",
+              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Widziany dalej niż 128 bloków od wszystkich graczy.",
+              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.why_lingering": {
+          "source": "Stayed 32 to 128 blocks from every player for 5 minutes.",
+          "context": {
+            "meaning": "Tooltip: why this mob type was listed.",
+            "location": "Toggle tooltip",
+            "trigger": "Hovering the switch",
+            "tone": "Short fact",
+            "grammar": "Sentence",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "5 minut zůstávalo 32 až 128 bloků od všech hráčů.",
+              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Se quedó 5 minutos entre 32 y 128 bloques de todos los jugadores.",
+              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Se quedó 5 minutos entre 32 y 128 bloques de todos los jugadores.",
+              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Ficou 5 minutos entre 32 e 128 blocos de todos os jogadores.",
+              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Ficou 5 minutos entre 32 e 128 blocos de todos os jogadores.",
+              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "5 Minuten lang 32 bis 128 Blöcke von allen Spielern entfernt geblieben.",
+              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Restée 5 minutes entre 32 et 128 blocs de tous les joueurs.",
+              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Przez 5 minut zostawał 32–128 bloków od wszystkich graczy.",
+              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.empty": {
+          "source": "No add-on mobs that refuse to despawn have been found yet. Mobs are checked only while they are loaded: play near them for a few minutes.",
+          "context": {
+            "meaning": "Menu body when nothing was flagged yet.",
+            "location": "Form body",
+            "trigger": "Opening the menu with an empty list",
+            "tone": "Friendly UI",
+            "grammar": "Two sentences",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Zatím se nenašlo žádné stvoření z doplňků, které by nemizelo. Stvoření se kontrolují, jen když jsou načtená: hrajte pár minut v jejich blízkosti.",
+              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Todavía no se ha encontrado ninguna criatura de complementos que no desaparezca. Las criaturas solo se comprueban mientras están cargadas: juega unos minutos cerca de ellas.",
+              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Todavía no se encontró ninguna criatura de complementos que no desaparezca. Las criaturas solo se revisan mientras están cargadas: juega unos minutos cerca de ellas.",
+              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Ainda não foi encontrada nenhuma criatura de add-ons que não desapareça. As criaturas só são verificadas enquanto estão carregadas: joga uns minutos perto delas.",
+              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Ainda não foi encontrada nenhuma criatura de add-ons que não desapareça. As criaturas só são verificadas enquanto estão carregadas: jogue alguns minutos perto delas.",
+              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Noch keine Add-on-Kreaturen gefunden, die nicht verschwinden. Kreaturen werden nur geprüft, solange sie geladen sind: Spiel ein paar Minuten in ihrer Nähe.",
+              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Aucune créature d'add-on qui refuse de disparaître n'a encore été trouvée. Les créatures ne sont vérifiées que lorsqu'elles sont chargées : jouez quelques minutes près d'elles.",
+              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Nie znaleziono jeszcze mobów z dodatków, które nie znikają. Moby są sprawdzane tylko wtedy, gdy są wczytane: pograj kilka minut w ich pobliżu.",
+              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.close": {
+          "source": "Close",
+          "context": {
+            "meaning": "Button closing the empty menu.",
+            "location": "Form button",
+            "trigger": "Empty menu",
+            "tone": "UI button",
+            "grammar": "Verb",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Zavřít",
+              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Cerrar",
+              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Cerrar",
+              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Fechar",
+              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Fechar",
+              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Schließen",
+              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Fermer",
+              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Zamknij",
+              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.save": {
+          "source": "Save",
+          "context": {
+            "meaning": "Submit button of the menu: stores the switches.",
+            "location": "Form submit button",
+            "trigger": "Menu with switches",
+            "tone": "UI button",
+            "grammar": "Verb",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Uložit",
+              "based_on": "13e4e1229457d95eab62389904a87b9b42efb83c72e9a7deac48f638b6d5f0ba",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Guardar",
+              "based_on": "13e4e1229457d95eab62389904a87b9b42efb83c72e9a7deac48f638b6d5f0ba",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Guardar",
+              "based_on": "13e4e1229457d95eab62389904a87b9b42efb83c72e9a7deac48f638b6d5f0ba",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Guardar",
+              "based_on": "13e4e1229457d95eab62389904a87b9b42efb83c72e9a7deac48f638b6d5f0ba",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Salvar",
+              "based_on": "13e4e1229457d95eab62389904a87b9b42efb83c72e9a7deac48f638b6d5f0ba",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Speichern",
+              "based_on": "13e4e1229457d95eab62389904a87b9b42efb83c72e9a7deac48f638b6d5f0ba",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Enregistrer",
+              "based_on": "13e4e1229457d95eab62389904a87b9b42efb83c72e9a7deac48f638b6d5f0ba",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Zapisz",
+              "based_on": "13e4e1229457d95eab62389904a87b9b42efb83c72e9a7deac48f638b6d5f0ba",
+              "status": "ai-draft"
+            }
+          }
+        }
+      }
+    }
+  }
+}

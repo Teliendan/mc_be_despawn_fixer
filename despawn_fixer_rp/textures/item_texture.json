@@ -1,0 +1,9 @@
+{
+    "resource_pack_name": "despawn_fixer",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "tel_despawn_fixer:despawn_tool": {
+            "textures": "textures/tel/despawn_fixer/items/despawn_tool"
+        }
+    }
+}

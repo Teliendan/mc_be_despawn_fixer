@@ -1,0 +1,15 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": { "identifier": "tel_despawn_fixer:despawn_tool_recipe" },
+        "tags": ["crafting_table"],
+        "pattern": ["PIP", "PBP"],
+        "key": {
+            "P": { "tag": "minecraft:planks" },
+            "I": { "item": "minecraft:ink_sac" },
+            "B": { "item": "minecraft:bone" }
+        },
+        "unlock": [ { "item": "minecraft:ink_sac" } ],
+        "result": { "item": "tel_despawn_fixer:despawn_tool", "count": 1 }
+    }
+}

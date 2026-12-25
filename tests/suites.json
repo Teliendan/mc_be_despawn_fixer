@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "suites": {
+    "suite-layout": [
+      "suite_layout.mjs"
+    ],
+    "despawn": [
+      "despawn_rules.mjs",
+      "scanner_menu.mjs"
+    ]
+  },
+  "support_files": {}
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "id": "despawn_fixer",
+  "name": "Despawn Fixer",
+  "locale": "en_US",
+  "adapter": "bedrock",
+  "behaviorPacks": [
+    "despawn_fixer_bp"
+  ],
+  "resourcePacks": [
+    "despawn_fixer_rp"
+  ],
+  "coverage": [
+    {
+      "pattern": "despawn_fixer_bp/scripts/main.js",
+      "featureId": "tel_despawn_fixer:despawn_tool"
+    },
+    {
+      "pattern": "despawn_fixer_bp/scripts/scanner.js",
+      "featureId": "tel_despawn_fixer:despawn_tool"
+    },
+    {
+      "pattern": "despawn_fixer_bp/scripts/rules.js",
+      "featureId": "tel_despawn_fixer:despawn_tool"
+    },
+    {
+      "pattern": "despawn_fixer_bp/scripts/store.js",
+      "featureId": "tel_despawn_fixer:despawn_tool"
+    },
+    {
+      "pattern": "despawn_fixer_bp/scripts/known.js",
+      "featureId": "tel_despawn_fixer:despawn_tool"
+    },
+    {
+      "pattern": "despawn_fixer_bp/scripts/menu.js",
+      "featureId": "tel_despawn_fixer:despawn_tool"
+    },
+    {
+      "pattern": "despawn_fixer_bp/scripts/messages.js",
+      "featureId": "tel_despawn_fixer:despawn_tool"
+    },
+    {
+      "pattern": "despawn_fixer_bp/scripts/message_helper.js",
+      "featureId": "tel_despawn_fixer:despawn_tool"
+    }
+  ],
+  "ruleValues": [],
+  "tableBindings": []
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "rp": "despawn_fixer_rp",
+  "textures": {
+    "tel/despawn_fixer/items/despawn_tool": {
+      "regions": [
+        {"select": {"colors": ["#eee3c8", "#cbbb96", "#6e5a3e"]}, "like": "items/bone"},
+        {"select": {"colors": ["#a5e8e0", "#58aaa6"]}, "like": "class:glass"},
+        {"select": "rest", "like": "blocks/planks_oak"}
+      ]
+    }
+  }
+}
