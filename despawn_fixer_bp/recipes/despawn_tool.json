@@ -3,12 +3,12 @@
     "minecraft:recipe_shaped": {
         "description": { "identifier": "tel_despawn_fixer:despawn_tool_recipe" },
         "tags": ["crafting_table"],
-        "pattern": ["S", "P"],
+        "pattern": ["B", "P"],
         "key": {
-            "S": { "item": "minecraft:stick" },
+            "B": { "item": "minecraft:bone" },
             "P": { "tag": "minecraft:planks" }
         },
-        "unlock": [ { "item": "minecraft:stick" } ],
+        "unlock": [ { "item": "minecraft:bone" } ],
         "result": { "item": "tel_despawn_fixer:despawn_tool", "count": 1 }
     }
 }

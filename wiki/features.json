@@ -14,7 +14,7 @@
           "id": "tel_despawn_fixer:despawn_tool/obtain",
           "kind": "crafting",
           "related": [],
-          "text": "Craft it at a crafting table from a Stick above Planks of any kind, for example to replace a lost one."
+          "text": "Craft it at a crafting table from a Bone above Planks of any kind, for example to replace a lost one."
         },
         {
           "id": "tel_despawn_fixer:despawn_tool/gift",
@@ -31,7 +31,7 @@
         },
         {
           "path": "despawn_fixer_bp/recipes/despawn_tool.json",
-          "sha256": "4b38230f59de2ecc5ce57678ce1ad25bca6acb1dad8b2dcaefcaa65d11e26dd6"
+          "sha256": "46f37f199c2baf68a1cc41837e65b6863a857c406a7b6c5671c135b02e9a3ce1"
         },
         {
           "path": "despawn_fixer_bp/scripts/main.js",
