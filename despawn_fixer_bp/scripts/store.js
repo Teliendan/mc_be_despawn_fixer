@@ -24,6 +24,8 @@ export function listTypes() {
   return Object.keys(types).sort().map((typeId) => ({ typeId, ...types[typeId] }));
 }
 
+export const onTypes = () => Object.keys(types).filter((typeId) => types[typeId].on);
+
 /** Records a newly flagged type; returns its entry. */
 export function flagType(typeId, why) {
   types[typeId] = { on: startsOn(typeId), why };

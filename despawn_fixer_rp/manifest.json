@@ -6,8 +6,8 @@
         "uuid": "8ed1a1d5-c2cc-4644-8656-ca97b840f027",
         "pack_scope": "world",
         "version": [
-            1,
             0,
+            1,
             0
         ],
         "min_engine_version": [

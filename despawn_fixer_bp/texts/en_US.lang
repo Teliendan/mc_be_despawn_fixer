@@ -2,4 +2,4 @@
 ## Context: Pack label for Despawn Fixer. Preserve the brand.
 pack.name=Despawn Fixer — Behavior Pack
 ## Context: Pack label for Despawn Fixer. Preserve the brand. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.
-pack.description=v1.0.0 · Updates & wiki: teliendan.com · Despawn Fixer — Behavior Pack
+pack.description=v0.1.0 · Updates & wiki: teliendan.com · Despawn Fixer — Behavior Pack

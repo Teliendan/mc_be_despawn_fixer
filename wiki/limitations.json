@@ -5,7 +5,7 @@
     "evidence": [
       {
         "path": "despawn_fixer_bp/scripts/scanner.js",
-        "sha256": "8b44a64763cce54dd38aca88cb5b87637c561c6e7aed51a04dd91693070ad6f9"
+        "sha256": "0394331b42349c146505f2802d7e5090a343db1f42583c2e4c79a778d45e1f8d"
       }
     ],
     "text": "Mobs in areas no player is near are not checked: they stay until someone comes close enough to load the area again, then they are listed or despawn."
@@ -16,11 +16,11 @@
     "evidence": [
       {
         "path": "despawn_fixer_bp/scripts/scanner.js",
-        "sha256": "8b44a64763cce54dd38aca88cb5b87637c561c6e7aed51a04dd91693070ad6f9"
+        "sha256": "0394331b42349c146505f2802d7e5090a343db1f42583c2e4c79a778d45e1f8d"
       },
       {
         "path": "despawn_fixer_bp/scripts/menu.js",
-        "sha256": "ab3fa002fea9c9aae7f2000bede637e7f6a9f19d9e759049900d0c836fef1e65"
+        "sha256": "41927c3951b177ef372ea23bc5a7aa5dccf5c566c81bca3a9291fd698604c942"
       }
     ],
     "text": "An add-on's boss, guard or quest mob can be listed too. Leave its kind switched off, or give the mob a name with a name tag so it always stays."

@@ -2,7 +2,7 @@
 ## Context: Pack label for Despawn Fixer. Preserve the brand.
 pack.name=Despawn Fixer — Resource Pack
 ## Context: Pack label for Despawn Fixer. Preserve the brand. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.
-pack.description=v1.0.0 · Updates & wiki: teliendan.com · Despawn Fixer — Resource Pack
+pack.description=v0.1.0 · Updates & wiki: teliendan.com · Despawn Fixer — Resource Pack
 ## Context: Item name of a wooden talking board that opens the menu choosing which add-on mobs despawn.
 item.tel_despawn_fixer:despawn_tool=Despawn Tool
 ## Context: Title of the menu opened by the Despawn Tool; same words as the item name.
@@ -21,9 +21,15 @@ tel_despawn_fixer.menu.mob=%s (%s)
 tel_despawn_fixer.menu.why_far=Seen more than 128 blocks from every player.
 ## Context: Tooltip: why this mob type was listed.
 tel_despawn_fixer.menu.why_lingering=Stayed 32 to 128 blocks from every player for 5 minutes.
-## Context: Menu body when nothing was flagged yet.
-tel_despawn_fixer.menu.empty=No add-on mobs that refuse to despawn have been found yet. Mobs are checked only while they are loaded: play near them for a few minutes.
-## Context: Button closing the empty menu.
-tel_despawn_fixer.menu.close=Close
+## Context: Label in the menu when nothing is listed yet.
+tel_despawn_fixer.menu.empty=No add-on mobs are listed yet. Switch on the search above, save, and play near the mobs that pile up.
 ## Context: Submit button of the menu: stores the switches.
 tel_despawn_fixer.menu.save=Save
+## Context: Switch at the top of the menu: starts or stops a 10-minute search for add-on mobs that do not despawn.
+tel_despawn_fixer.menu.search=Search for mobs that stay (10 minutes)
+## Context: Tooltip of the search switch.
+tel_despawn_fixer.menu.search_tooltip=For 10 minutes, mobs from other add-ons are watched while they are loaded. Play near them: listing one can take up to 5 minutes.
+## Context: Chat when an operator starts the search.
+tel_despawn_fixer.chat.search_started=§eDespawn Fixer:§r searching for 10 minutes. Play near the mobs that pile up.
+## Context: Chat when the search ends (after 10 minutes or switched off). The number is how many mob kinds were added to the list.
+tel_despawn_fixer.chat.search_done=§eDespawn Fixer:§r search finished. Newly listed kinds of mob: %s.

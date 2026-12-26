@@ -757,109 +757,55 @@
           }
         },
         "tel_despawn_fixer.menu.empty": {
-          "source": "No add-on mobs that refuse to despawn have been found yet. Mobs are checked only while they are loaded: play near them for a few minutes.",
+          "source": "No add-on mobs are listed yet. Switch on the search above, save, and play near the mobs that pile up.",
           "context": {
-            "meaning": "Menu body when nothing was flagged yet.",
-            "location": "Form body",
+            "meaning": "Label in the menu when nothing is listed yet.",
+            "location": "Form label",
             "trigger": "Opening the menu with an empty list",
             "tone": "Friendly UI",
             "grammar": "Two sentences",
-            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player."
           },
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "Zatím se nenašlo žádné stvoření z doplňků, které by nemizelo. Stvoření se kontrolují, jen když jsou načtená: hrajte pár minut v jejich blízkosti.",
-              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "text": "Zatím tu nejsou žádná stvoření z doplňků. Zapněte hledání nahoře, uložte a hrajte poblíž stvoření, kterých přibývá.",
+              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "Todavía no se ha encontrado ninguna criatura de complementos que no desaparezca. Las criaturas solo se comprueban mientras están cargadas: juega unos minutos cerca de ellas.",
-              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "text": "Todavía no hay criaturas de complementos en la lista. Activa la búsqueda de arriba, guarda y juega cerca de las criaturas que se acumulan.",
+              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "Todavía no se encontró ninguna criatura de complementos que no desaparezca. Las criaturas solo se revisan mientras están cargadas: juega unos minutos cerca de ellas.",
-              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "text": "Todavía no hay criaturas de complementos en la lista. Activa la búsqueda de arriba, guarda y juega cerca de las criaturas que se acumulan.",
+              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "Ainda não foi encontrada nenhuma criatura de add-ons que não desapareça. As criaturas só são verificadas enquanto estão carregadas: joga uns minutos perto delas.",
-              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "text": "Ainda não há criaturas de add-ons na lista. Ativa a procura acima, guarda e joga perto das criaturas que se acumulam.",
+              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "Ainda não foi encontrada nenhuma criatura de add-ons que não desapareça. As criaturas só são verificadas enquanto estão carregadas: jogue alguns minutos perto delas.",
-              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "text": "Ainda não há criaturas de add-ons na lista. Ative a procura acima, salve e jogue perto das criaturas que se acumulam.",
+              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "Noch keine Add-on-Kreaturen gefunden, die nicht verschwinden. Kreaturen werden nur geprüft, solange sie geladen sind: Spiel ein paar Minuten in ihrer Nähe.",
-              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "text": "Noch stehen keine Add-on-Kreaturen in der Liste. Schalte oben die Suche ein, speichere und spiel in der Nähe der Kreaturen, die sich ansammeln.",
+              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "Aucune créature d'add-on qui refuse de disparaître n'a encore été trouvée. Les créatures ne sont vérifiées que lorsqu'elles sont chargées : jouez quelques minutes près d'elles.",
-              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
+              "text": "Aucune créature d'add-on n'est encore listée. Activez la recherche ci-dessus, enregistrez et jouez près des créatures qui s'accumulent.",
+              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "Nie znaleziono jeszcze mobów z dodatków, które nie znikają. Moby są sprawdzane tylko wtedy, gdy są wczytane: pograj kilka minut w ich pobliżu.",
-              "based_on": "b1ca61c096f47e5f1feb56daec433516c7f87fd0d2e9c87adae6c6391d1a5d5a",
-              "status": "ai-draft"
-            }
-          }
-        },
-        "tel_despawn_fixer.menu.close": {
-          "source": "Close",
-          "context": {
-            "meaning": "Button closing the empty menu.",
-            "location": "Form button",
-            "trigger": "Empty menu",
-            "tone": "UI button",
-            "grammar": "Verb",
-            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
-          },
-          "placeholders": [],
-          "translations": {
-            "cs_CZ": {
-              "text": "Zavřít",
-              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
-              "status": "ai-draft"
-            },
-            "es_ES": {
-              "text": "Cerrar",
-              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
-              "status": "ai-draft"
-            },
-            "es_MX": {
-              "text": "Cerrar",
-              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
-              "status": "ai-draft"
-            },
-            "pt_PT": {
-              "text": "Fechar",
-              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
-              "status": "ai-draft"
-            },
-            "pt_BR": {
-              "text": "Fechar",
-              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
-              "status": "ai-draft"
-            },
-            "de_DE": {
-              "text": "Schließen",
-              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
-              "status": "ai-draft"
-            },
-            "fr_FR": {
-              "text": "Fermer",
-              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
-              "status": "ai-draft"
-            },
-            "pl_PL": {
-              "text": "Zamknij",
-              "based_on": "799192b79ed8dd467b4f77d5194d199d19ebdb74f583d1e85307e47f954ee9e9",
+              "text": "Na liście nie ma jeszcze mobów z dodatków. Włącz wyszukiwanie powyżej, zapisz i graj w pobliżu mobów, których przybywa.",
+              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
               "status": "ai-draft"
             }
           }
@@ -914,6 +860,228 @@
             "pl_PL": {
               "text": "Zapisz",
               "based_on": "13e4e1229457d95eab62389904a87b9b42efb83c72e9a7deac48f638b6d5f0ba",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.search": {
+          "source": "Search for mobs that stay (10 minutes)",
+          "context": {
+            "meaning": "Switch at the top of the menu: starts or stops a 10-minute search for add-on mobs that do not despawn.",
+            "location": "Form toggle label",
+            "trigger": "Opening the menu",
+            "tone": "Concise UI",
+            "grammar": "Short label",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Hledat stvoření, která nemizí (10 minut)",
+              "based_on": "da1cd05bb11168ce973273e4a441a214a50a0062069c0276e40ed6528e901958",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Buscar criaturas que no desaparecen (10 minutos)",
+              "based_on": "da1cd05bb11168ce973273e4a441a214a50a0062069c0276e40ed6528e901958",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Buscar criaturas que no desaparecen (10 minutos)",
+              "based_on": "da1cd05bb11168ce973273e4a441a214a50a0062069c0276e40ed6528e901958",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Procurar criaturas que não desaparecem (10 minutos)",
+              "based_on": "da1cd05bb11168ce973273e4a441a214a50a0062069c0276e40ed6528e901958",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Procurar criaturas que não desaparecem (10 minutos)",
+              "based_on": "da1cd05bb11168ce973273e4a441a214a50a0062069c0276e40ed6528e901958",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Nach Kreaturen suchen, die bleiben (10 Minuten)",
+              "based_on": "da1cd05bb11168ce973273e4a441a214a50a0062069c0276e40ed6528e901958",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Chercher les créatures qui restent (10 minutes)",
+              "based_on": "da1cd05bb11168ce973273e4a441a214a50a0062069c0276e40ed6528e901958",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Szukaj mobów, które nie znikają (10 minut)",
+              "based_on": "da1cd05bb11168ce973273e4a441a214a50a0062069c0276e40ed6528e901958",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.search_tooltip": {
+          "source": "For 10 minutes, mobs from other add-ons are watched while they are loaded. Play near them: listing one can take up to 5 minutes.",
+          "context": {
+            "meaning": "Tooltip of the search switch.",
+            "location": "Toggle tooltip",
+            "trigger": "Hovering the switch",
+            "tone": "Clear UI",
+            "grammar": "Two sentences",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Po 10 minut se sledují načtená stvoření z jiných doplňků. Hrajte v jejich blízkosti: než se nějaké objeví v seznamu, může to trvat až 5 minut.",
+              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Durante 10 minutos se vigilan las criaturas cargadas de otros complementos. Juega cerca de ellas: que aparezca una en la lista puede tardar hasta 5 minutos.",
+              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Durante 10 minutos se vigilan las criaturas cargadas de otros complementos. Juega cerca de ellas: que aparezca una en la lista puede tardar hasta 5 minutos.",
+              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Durante 10 minutos, as criaturas carregadas de outros add-ons são observadas. Joga perto delas: uma pode demorar até 5 minutos a aparecer na lista.",
+              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Durante 10 minutos, as criaturas carregadas de outros add-ons são observadas. Jogue perto delas: uma pode levar até 5 minutos para aparecer na lista.",
+              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "10 Minuten lang werden geladene Kreaturen aus anderen Add-ons beobachtet. Spiel in ihrer Nähe: Bis eine in der Liste steht, kann es bis zu 5 Minuten dauern.",
+              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Pendant 10 minutes, les créatures chargées des autres add-ons sont observées. Jouez près d'elles : une créature peut mettre jusqu'à 5 minutes à apparaître dans la liste.",
+              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Przez 10 minut obserwowane są wczytane moby z innych dodatków. Graj w ich pobliżu: zanim któryś trafi na listę, może minąć do 5 minut.",
+              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.chat.search_started": {
+          "source": "§eDespawn Fixer:§r searching for 10 minutes. Play near the mobs that pile up.",
+          "context": {
+            "meaning": "Chat when an operator starts the search.",
+            "location": "Chat, operators only",
+            "trigger": "Search switched on and saved",
+            "tone": "Plain chat",
+            "grammar": "Two short sentences",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "§eDespawn Fixer:§r hledám 10 minut. Hrajte poblíž stvoření, kterých přibývá.",
+              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "§eDespawn Fixer:§r buscando durante 10 minutos. Juega cerca de las criaturas que se acumulan.",
+              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "§eDespawn Fixer:§r buscando durante 10 minutos. Juega cerca de las criaturas que se acumulan.",
+              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "§eDespawn Fixer:§r a procurar durante 10 minutos. Joga perto das criaturas que se acumulam.",
+              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "§eDespawn Fixer:§r procurando por 10 minutos. Jogue perto das criaturas que se acumulam.",
+              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "§eDespawn Fixer:§r Suche läuft 10 Minuten. Spiel in der Nähe der Kreaturen, die sich ansammeln.",
+              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "§eDespawn Fixer :§r recherche pendant 10 minutes. Jouez près des créatures qui s'accumulent.",
+              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "§eDespawn Fixer:§r szukam przez 10 minut. Graj w pobliżu mobów, których przybywa.",
+              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.chat.search_done": {
+          "source": "§eDespawn Fixer:§r search finished. Newly listed kinds of mob: %s.",
+          "context": {
+            "meaning": "Chat when the search ends (after 10 minutes or switched off). The number is how many mob kinds were added to the list.",
+            "location": "Chat, operators only",
+            "trigger": "Search ends",
+            "tone": "Plain chat",
+            "grammar": "Count label after a colon to avoid plural grammar",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player."
+          },
+          "placeholders": [
+            {
+              "name": "count",
+              "type": "string",
+              "meaning": "count: number of newly listed mob kinds, may be 0"
+            }
+          ],
+          "translations": {
+            "cs_CZ": {
+              "text": "§eDespawn Fixer:§r hledání skončilo. Nově přidané druhy stvoření: %s.",
+              "based_on": "f4a76e496e91479b903311a1ea41bd7a4b96a847526e52900017d09321d6fc05",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "§eDespawn Fixer:§r búsqueda terminada. Tipos de criatura añadidos: %s.",
+              "based_on": "f4a76e496e91479b903311a1ea41bd7a4b96a847526e52900017d09321d6fc05",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "§eDespawn Fixer:§r búsqueda terminada. Tipos de criatura agregados: %s.",
+              "based_on": "f4a76e496e91479b903311a1ea41bd7a4b96a847526e52900017d09321d6fc05",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "§eDespawn Fixer:§r procura terminada. Tipos de criatura adicionados: %s.",
+              "based_on": "f4a76e496e91479b903311a1ea41bd7a4b96a847526e52900017d09321d6fc05",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "§eDespawn Fixer:§r procura concluída. Tipos de criatura adicionados: %s.",
+              "based_on": "f4a76e496e91479b903311a1ea41bd7a4b96a847526e52900017d09321d6fc05",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "§eDespawn Fixer:§r Suche beendet. Neu gelistete Kreaturenarten: %s.",
+              "based_on": "f4a76e496e91479b903311a1ea41bd7a4b96a847526e52900017d09321d6fc05",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "§eDespawn Fixer :§r recherche terminée. Types de créatures ajoutés : %s.",
+              "based_on": "f4a76e496e91479b903311a1ea41bd7a4b96a847526e52900017d09321d6fc05",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "§eDespawn Fixer:§r wyszukiwanie zakończone. Nowo dodane rodzaje mobów: %s.",
+              "based_on": "f4a76e496e91479b903311a1ea41bd7a4b96a847526e52900017d09321d6fc05",
               "status": "ai-draft"
             }
           }
