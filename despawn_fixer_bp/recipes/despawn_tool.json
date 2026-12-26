@@ -8,7 +8,7 @@
             "B": { "item": "minecraft:bone" },
             "P": { "tag": "minecraft:planks" }
         },
-        "unlock": [ { "item": "minecraft:bone" } ],
+        "unlock": [ { "item": "minecraft:bone" }, { "item": "tel_despawn_fixer:despawn_tool" } ],
         "result": { "item": "tel_despawn_fixer:despawn_tool", "count": 1 }
     }
 }

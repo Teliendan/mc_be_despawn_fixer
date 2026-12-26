@@ -31,7 +31,7 @@
         },
         {
           "path": "despawn_fixer_bp/recipes/despawn_tool.json",
-          "sha256": "46f37f199c2baf68a1cc41837e65b6863a857c406a7b6c5671c135b02e9a3ce1"
+          "sha256": "593ed4dcbb4c1bf0d42588a84ae096caf91b6773c100e9eb875e41f42426fd07"
         },
         {
           "path": "despawn_fixer_bp/scripts/main.js",
