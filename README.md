@@ -7,7 +7,7 @@ Some add-on mobs never despawn: they pile up in caves around your base and take 
 ## Features
 
 - **Finds the mobs that stay:** switch on the search in the Despawn Tool and play near the mobs that pile up. For 10 minutes the add-on watches loaded mobs from other add-ons. A kind of mob is listed when one stays more than 128 blocks from every player, or stays 32 to 128 blocks away for 5 minutes, where a vanilla mob would have despawned. Operators get a chat message for each kind it lists.
-- **Despawn Tool:** use it to start the search and to open the list, one switch per listed kind with the add-on it comes from. Switch a kind on and press Save. Usually a one-time setup per world. Only operators can use it. Every operator gets one the first time they join; craft more from planks with an ink sac and a bone.
+- **Despawn Tool:** use it to start the search and to open the list, one switch per listed kind with the add-on it comes from. Switch a kind on and press Save. Usually a one-time setup per world. Only operators can use it. Every operator gets one the first time they join; if you lose it, craft a new one from a stick above any planks.
 - **Vanilla despawn rules:** mobs of a switched-on kind despawn at once more than 128 blocks from every player, and now and then once they have been more than 32 blocks away for 30 seconds. They drop nothing when they despawn.
 - **Your mobs are safe:** named, tamed and leashed mobs, and mobs riding or being ridden, always stay. A name tag keeps any single mob.
 - **Known add-ons:** listed mobs from Towers & Dungeons start switched on; mobs from other add-ons start off until you switch them on.

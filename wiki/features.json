@@ -14,7 +14,7 @@
           "id": "tel_despawn_fixer:despawn_tool/obtain",
           "kind": "crafting",
           "related": [],
-          "text": "Craft it at a crafting table: Planks, an Ink Sac and Planks on top, Planks, a Bone and Planks below. Any kind of planks works."
+          "text": "Craft it at a crafting table from a Stick above Planks of any kind, for example to replace a lost one."
         },
         {
           "id": "tel_despawn_fixer:despawn_tool/gift",
@@ -31,7 +31,7 @@
         },
         {
           "path": "despawn_fixer_bp/recipes/despawn_tool.json",
-          "sha256": "c4df8fb92416a6d65259ef42aa77b7a0492652257d3b0eb1a9f7b215d1030434"
+          "sha256": "4b38230f59de2ecc5ce57678ce1ad25bca6acb1dad8b2dcaefcaa65d11e26dd6"
         },
         {
           "path": "despawn_fixer_bp/scripts/main.js",
