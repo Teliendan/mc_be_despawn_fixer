@@ -13,8 +13,11 @@ mock.reset();
 mock.entityTypes = ["minecraft:player", "minecraft:zombie", "tcs_tad:snow_wraith", "other:pet", "other:chair"];
 const overworld = mock.dimension("minecraft:overworld");
 function player(level) {
-  return { dimension: overworld, location: { x: 0, y: 64, z: 0 }, playerPermissionLevel: level, messages: [], sounds: [],
-    sendMessage(m) { this.messages.push(m); }, playSound(s) { this.sounds.push(s); } };
+  const items = [], props = new Map();
+  return { dimension: overworld, location: { x: 0, y: 64, z: 0 }, playerPermissionLevel: level, messages: [], sounds: [], items,
+    sendMessage(m) { this.messages.push(m); }, playSound(s) { this.sounds.push(s); },
+    getDynamicProperty: (k) => props.get(k), setDynamicProperty: (k, v) => props.set(k, v),
+    getComponent: (id) => (id === "minecraft:inventory" ? { container: { addItem: (stack) => { items.push(stack); } } } : undefined) };
 }
 const op = player(2), member = player(1);
 mock.players = [op, member];
@@ -39,6 +42,12 @@ const use = async (source, response) => {
   await mock.advance(1);
   return forms.shown.at(-1)?.form;
 };
+
+// First spawn: operators get one Despawn Tool, once; other players none.
+for (const p of [op, member, op]) mock.fire("playerSpawn", { player: p, initialSpawn: true });
+mock.fire("playerSpawn", { player: op, initialSpawn: false });
+assert.deepEqual(op.items.map((i) => i.typeId), ["tel_despawn_fixer:despawn_tool"]);
+assert.deepEqual(member.items, []);
 
 // Nothing runs until a search is started: no evidence, no list.
 await mock.advance(20 * (FAR_SCANS + 5));

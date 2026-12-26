@@ -15,6 +15,12 @@
           "kind": "crafting",
           "related": [],
           "text": "Craft it at a crafting table: Planks, an Ink Sac and Planks on top, Planks, a Bone and Planks below. Any kind of planks works."
+        },
+        {
+          "id": "tel_despawn_fixer:despawn_tool/gift",
+          "kind": "gift",
+          "related": [],
+          "text": "Every operator gets one the first time they join a world with this add-on, including operators who join later."
         }
       ],
       "relations": [],
@@ -26,6 +32,10 @@
         {
           "path": "despawn_fixer_bp/recipes/despawn_tool.json",
           "sha256": "c4df8fb92416a6d65259ef42aa77b7a0492652257d3b0eb1a9f7b215d1030434"
+        },
+        {
+          "path": "despawn_fixer_bp/scripts/main.js",
+          "sha256": "54d64d9ec6707a404303fef91993c612d0458da11efa91950a35a35c68ccf696"
         }
       ]
     }

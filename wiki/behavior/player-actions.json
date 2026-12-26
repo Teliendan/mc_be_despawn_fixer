@@ -39,7 +39,7 @@
     "evidence": [
       {
         "path": "despawn_fixer_bp/scripts/main.js",
-        "sha256": "a4ba012122b95ceefda14ee3207c807cbe7da89af5cf561e62917608acceec79"
+        "sha256": "54d64d9ec6707a404303fef91993c612d0458da11efa91950a35a35c68ccf696"
       },
       {
         "path": "despawn_fixer_bp/scripts/menu.js",
