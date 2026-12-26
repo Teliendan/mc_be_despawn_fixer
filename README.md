@@ -31,7 +31,7 @@ Requirements: needs Minecraft Bedrock 1.26.70 or newer (tested on 1.26.70). No e
 
 ## Feedback
 
-Found a bug or have an idea? Open an issue on [GitHub](https://github.com/Teliendan/mc_be_despawn_fixer/issues).
+Found a bug or have an idea? Tell me through the [report form](https://teliendan.com/contact/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme#report). GitHub issues work too.
 
 ## Credits
 
