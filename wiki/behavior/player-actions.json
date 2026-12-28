@@ -84,6 +84,6 @@
         "sha256": "1ceef346e2241dcaef386f9da049e5f7040fa4be9576d66eef0b44d36cd81ebe"
       }
     ],
-    "text": "The switch for every mob of an add-on also covers kinds you have not met yet, and switches all its listed kinds on. It leaves out entities of the add-on that do not move on their own, such as markers and dungeon fixtures."
+    "text": "The switch for every mob of an add-on also covers kinds you have not met yet, and switches all its listed kinds on. It leaves out the add-on's parts that cannot move on their own, such as markers, spawners and treasure chests."
   }
 ]

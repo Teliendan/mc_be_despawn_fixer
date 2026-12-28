@@ -11,7 +11,7 @@ Some add-on mobs never despawn: they pile up in caves around your base and take 
 - **Vanilla despawn rules:** mobs of a switched-on kind despawn at once more than 128 blocks from every player, and now and then once they have been more than 32 blocks away for 30 seconds. They drop nothing when they despawn.
 - **Your mobs are safe:** named, tamed and leashed mobs, and mobs riding or being ridden, always stay. A name tag keeps any single mob.
 - **Known add-ons:** listed mobs from Towers & Dungeons start switched on; mobs from other add-ons start off until you switch them on.
-- **Whole add-ons:** one switch makes every mob of an add-on despawn, including kinds you have not met yet. Entities that do not move on their own, such as markers and dungeon fixtures, are left out.
+- **Whole add-ons:** one switch makes every mob of an add-on despawn, including kinds you have not met yet. The add-on's parts that cannot move on their own, such as markers, spawners and treasure chests, are left out.
 - **Light on your device:** the search runs only for its 10 minutes; afterwards only the switched-on kinds are looked up, every 5 seconds.
 - **Leaves vanilla alone:** Minecraft's own mobs and the other add-ons' files are never touched.
 - **Vibrant Visuals:** the Despawn Tool in your hand shows the grain of oak planks, a bone-like planchette and a glassy lens.
