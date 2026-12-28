@@ -13,23 +13,33 @@ tel_despawn_fixer.chat.flagged_on=§eDespawn Fixer:§r %s (%s) was not despawnin
 tel_despawn_fixer.chat.flagged_off=§eDespawn Fixer:§r %s (%s) does not despawn. To make it despawn like vanilla mobs, switch it on with the Despawn Tool.
 ## Context: Refusal when a non-operator uses the Despawn Tool.
 tel_despawn_fixer.chat.operators_only=Only operators can change which mobs despawn.
-## Context: Explanation at the top of the menu above the switches.
-tel_despawn_fixer.menu.intro=These add-on mobs stayed where vanilla mobs would despawn. Switched on, they despawn by the vanilla rules: at once beyond 128 blocks from every player, now and then beyond 32. Named, tamed and leashed mobs always stay.
-## Context: Switch label: mob name and the add-on it comes from.
-tel_despawn_fixer.menu.mob=%s (%s)
-## Context: Tooltip: why this mob type was listed.
-tel_despawn_fixer.menu.why_far=Seen more than 128 blocks from every player.
-## Context: Tooltip: why this mob type was listed.
-tel_despawn_fixer.menu.why_lingering=Stayed 32 to 128 blocks from every player for 5 minutes.
-## Context: Label in the menu when nothing is listed yet.
-tel_despawn_fixer.menu.empty=No add-on mobs are listed yet. Switch on the search above, save, and play near the mobs that pile up.
+## Context: Main page body of the Despawn Tool menu, above the search button and one button per add-on.
+tel_despawn_fixer.menu.intro=Add-on mobs that stayed where vanilla mobs would despawn, by add-on. Pick an add-on to make its mobs despawn by the vanilla rules. The search looks for more.
+## Context: Tooltip: why this mob kind was listed.
+tel_despawn_fixer.menu.why_lingering=Stayed 32 to 48 blocks from every player for 5 minutes.
+## Context: Main page body when nothing was flagged yet; the search button is below it.
+tel_despawn_fixer.menu.empty=No add-on mobs are listed yet. Start the search, then walk back to places you have been before: mobs that come back from the save, or stay close by for 5 minutes, get listed.
 ## Context: Submit button of the menu: stores the switches.
 tel_despawn_fixer.menu.save=Save
 ## Context: Switch at the top of the menu: starts or stops a 10-minute search for add-on mobs that do not despawn.
 tel_despawn_fixer.menu.search=Search for mobs that stay (10 minutes)
-## Context: Tooltip of the search switch.
-tel_despawn_fixer.menu.search_tooltip=For 10 minutes, mobs from other add-ons are watched while they are loaded. Play near them: listing one can take up to 5 minutes.
-## Context: Chat when an operator starts the search.
-tel_despawn_fixer.chat.search_started=§eDespawn Fixer:§r searching for 10 minutes. Play near the mobs that pile up.
+## Context: Chat line when the operator starts the search.
+tel_despawn_fixer.chat.search_started=§eDespawn Fixer:§r searching for 10 minutes. Walk back to places you have been before.
 ## Context: Chat when the search ends (after 10 minutes or switched off). The number is how many mob kinds were added to the list.
 tel_despawn_fixer.chat.search_done=§eDespawn Fixer:§r search finished. Newly listed kinds of mob: %s.
+## Context: Main page button that ends the running 10-minute search.
+tel_despawn_fixer.menu.search_stop=Stop the search
+## Context: Second line of an add-on button: the add-on switch is on, so all its mobs despawn.
+tel_despawn_fixer.menu.state_all=Every mob despawns
+## Context: Second line of an add-on button: how many of its listed mob kinds are switched on.
+tel_despawn_fixer.menu.state_some=%s of %s listed kinds despawn
+## Context: Second line of an add-on button: none of its mobs is switched on.
+tel_despawn_fixer.menu.state_none=Nothing despawns
+## Context: Switch at the top of an add-on page: all mob kinds of the add-on despawn, also kinds not met yet.
+tel_despawn_fixer.menu.addon_all=Every mob of %s
+## Context: Tooltip warning of the add-on switch.
+tel_despawn_fixer.menu.addon_all_tooltip=Also kinds not met yet, bosses and dungeon guards included: they despawn when every player is far away. Named, tamed, leashed and ridden mobs always stay.
+## Context: Text on an add-on page between the add-on switch and the switches for single mob kinds.
+tel_despawn_fixer.menu.rules=Switched on, mobs despawn by the vanilla rules: at once beyond 128 blocks from every player, now and then beyond 32. Named, tamed and leashed mobs always stay. Or switch kinds one by one:
+## Context: Tooltip: why this mob kind was listed. Vanilla mobs despawn before their area is saved, these returned.
+tel_despawn_fixer.menu.why_saved=Came back from the save after its area was unloaded.

@@ -530,182 +530,63 @@
           }
         },
         "tel_despawn_fixer.menu.intro": {
-          "source": "These add-on mobs stayed where vanilla mobs would despawn. Switched on, they despawn by the vanilla rules: at once beyond 128 blocks from every player, now and then beyond 32. Named, tamed and leashed mobs always stay.",
+          "source": "Add-on mobs that stayed where vanilla mobs would despawn, by add-on. Pick an add-on to make its mobs despawn by the vanilla rules. The search looks for more.",
           "context": {
-            "meaning": "Explanation at the top of the menu above the switches.",
-            "location": "Form label",
+            "meaning": "Main page body of the Despawn Tool menu, above the search button and one button per add-on.",
+            "location": "Form body",
             "trigger": "Opening the menu",
             "tone": "Clear, friendly UI",
-            "grammar": "Short paragraph",
+            "grammar": "Three short sentences",
             "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
           },
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "Tato stvoření z doplňků zůstávala tam, kde by stvoření ze základní hry zmizela. Když je zapnete, mizí podle pravidel základní hry: hned dál než 128 bloků od všech hráčů a občas dál než 32. Pojmenovaná, ochočená a uvázaná stvoření zůstávají vždy.",
-              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "text": "Stvoření z doplňků, která zůstávala tam, kde by stvoření ze základní hry zmizela, podle doplňků. Vyberte doplněk a jeho stvoření budou mizet podle pravidel základní hry. Hledání najde další.",
+              "based_on": "268ca526fffaacd71b54409a68ef8092dd9acc318ce419dafb3b3030bd8103d2",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "Estas criaturas de complementos se quedaron donde las criaturas de Vanilla habrían desaparecido. Si las activas, desaparecen según las reglas de Vanilla: al instante a más de 128 bloques de todos los jugadores y de vez en cuando a más de 32. Las criaturas con nombre, domesticadas o atadas con correa se quedan siempre.",
-              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "text": "Criaturas de complementos que se quedaron donde las criaturas de Vanilla habrían desaparecido, por complemento. Elige un complemento para que sus criaturas desaparezcan según las reglas de Vanilla. La búsqueda encuentra más.",
+              "based_on": "268ca526fffaacd71b54409a68ef8092dd9acc318ce419dafb3b3030bd8103d2",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "Estas criaturas de complementos se quedaron donde las criaturas de Vanilla habrían desaparecido. Si las activas, desaparecen según las reglas de Vanilla: al instante a más de 128 bloques de todos los jugadores y de vez en cuando a más de 32. Las criaturas con nombre, domesticadas o atadas con correa se quedan siempre.",
-              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "text": "Criaturas de complementos que se quedaron donde las criaturas de Vanilla habrían desaparecido, por complemento. Elige un complemento para que sus criaturas desaparezcan según las reglas de Vanilla. La búsqueda encuentra más.",
+              "based_on": "268ca526fffaacd71b54409a68ef8092dd9acc318ce419dafb3b3030bd8103d2",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "Estas criaturas de add-ons ficaram onde as criaturas do Vanilla teriam desaparecido. Se as ativares, desaparecem segundo as regras do Vanilla: logo a mais de 128 blocos de todos os jogadores e de vez em quando a mais de 32. As criaturas com nome, domesticadas ou presas por trela ficam sempre.",
-              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "text": "Criaturas de add-ons que ficaram onde as criaturas do Vanilla teriam desaparecido, por add-on. Escolhe um add-on para que as suas criaturas desapareçam segundo as regras do Vanilla. A procura encontra mais.",
+              "based_on": "268ca526fffaacd71b54409a68ef8092dd9acc318ce419dafb3b3030bd8103d2",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "Estas criaturas de add-ons ficaram onde as criaturas do Vanilla teriam desaparecido. Se você ativá-las, elas desaparecem pelas regras do Vanilla: na hora a mais de 128 blocos de todos os jogadores e de vez em quando a mais de 32. Criaturas com nome, domesticadas ou presas na guia ficam sempre.",
-              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "text": "Criaturas de add-ons que ficaram onde as criaturas do Vanilla teriam desaparecido, por add-on. Escolha um add-on para que as criaturas dele desapareçam pelas regras do Vanilla. A procura encontra mais.",
+              "based_on": "268ca526fffaacd71b54409a68ef8092dd9acc318ce419dafb3b3030bd8103d2",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "Diese Kreaturen aus Add-ons sind geblieben, wo Vanilla-Kreaturen verschwunden wären. Eingeschaltet verschwinden sie nach den Vanilla-Regeln: sofort weiter als 128 Blöcke von allen Spielern entfernt, ab und zu schon ab 32. Benannte, gezähmte und angeleinte Kreaturen bleiben immer.",
-              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "text": "Kreaturen aus Add-ons, die geblieben sind, wo Vanilla-Kreaturen verschwunden wären, nach Add-on. Wähle ein Add-on, damit seine Kreaturen nach den Vanilla-Regeln verschwinden. Die Suche findet weitere.",
+              "based_on": "268ca526fffaacd71b54409a68ef8092dd9acc318ce419dafb3b3030bd8103d2",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "Ces créatures d'add-ons sont restées là où les créatures de Vanilla auraient disparu. Activées, elles disparaissent selon les règles de Vanilla : aussitôt à plus de 128 blocs de tous les joueurs, et de temps en temps à plus de 32. Les créatures nommées, apprivoisées ou tenues en laisse restent toujours.",
-              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
+              "text": "Créatures d'add-ons restées là où les créatures de Vanilla auraient disparu, par add-on. Choisissez un add-on pour que ses créatures disparaissent selon les règles de Vanilla. La recherche en trouve d'autres.",
+              "based_on": "268ca526fffaacd71b54409a68ef8092dd9acc318ce419dafb3b3030bd8103d2",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "Te moby z dodatków zostawały tam, gdzie moby z Vanilli by zniknęły. Po włączeniu znikają według zasad z Vanilli: od razu dalej niż 128 bloków od wszystkich graczy i od czasu do czasu dalej niż 32. Nazwane, oswojone i uwiązane na smyczy moby zostają zawsze.",
-              "based_on": "f211703d2e20c91346531b2ef01651cc2a307a0e6ff1735e020552fae29ae4ba",
-              "status": "ai-draft"
-            }
-          }
-        },
-        "tel_despawn_fixer.menu.mob": {
-          "source": "%s (%s)",
-          "context": {
-            "meaning": "Switch label: mob name and the add-on it comes from.",
-            "location": "Form toggle label",
-            "trigger": "Opening the menu",
-            "tone": "Label",
-            "grammar": "Name followed by add-on in brackets",
-            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
-          },
-          "placeholders": [
-            {
-              "name": "mob_name",
-              "type": "string",
-              "meaning": "mob_name: the add-on mob's own translated name, e.g. Snow Wraith"
-            },
-            {
-              "name": "addon_name",
-              "type": "string",
-              "meaning": "addon_name: the add-on's brand name or namespace, e.g. Towers & Dungeons; never translated"
-            }
-          ],
-          "translations": {
-            "cs_CZ": {
-              "text": "%s (%s)",
-              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
-              "status": "ai-draft"
-            },
-            "es_ES": {
-              "text": "%s (%s)",
-              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
-              "status": "ai-draft"
-            },
-            "es_MX": {
-              "text": "%s (%s)",
-              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
-              "status": "ai-draft"
-            },
-            "pt_PT": {
-              "text": "%s (%s)",
-              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
-              "status": "ai-draft"
-            },
-            "pt_BR": {
-              "text": "%s (%s)",
-              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
-              "status": "ai-draft"
-            },
-            "de_DE": {
-              "text": "%s (%s)",
-              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
-              "status": "ai-draft"
-            },
-            "fr_FR": {
-              "text": "%s (%s)",
-              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
-              "status": "ai-draft"
-            },
-            "pl_PL": {
-              "text": "%s (%s)",
-              "based_on": "1b82be2805eda683edbf1b03bfec6381a8563e6052f7f881713f5a628b5f7336",
-              "status": "ai-draft"
-            }
-          }
-        },
-        "tel_despawn_fixer.menu.why_far": {
-          "source": "Seen more than 128 blocks from every player.",
-          "context": {
-            "meaning": "Tooltip: why this mob type was listed.",
-            "location": "Toggle tooltip",
-            "trigger": "Hovering the switch",
-            "tone": "Short fact",
-            "grammar": "Sentence without subject or with the mob as subject",
-            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
-          },
-          "placeholders": [],
-          "translations": {
-            "cs_CZ": {
-              "text": "Viděno dál než 128 bloků od všech hráčů.",
-              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
-              "status": "ai-draft"
-            },
-            "es_ES": {
-              "text": "Vista a más de 128 bloques de todos los jugadores.",
-              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
-              "status": "ai-draft"
-            },
-            "es_MX": {
-              "text": "Vista a más de 128 bloques de todos los jugadores.",
-              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
-              "status": "ai-draft"
-            },
-            "pt_PT": {
-              "text": "Vista a mais de 128 blocos de todos os jogadores.",
-              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
-              "status": "ai-draft"
-            },
-            "pt_BR": {
-              "text": "Vista a mais de 128 blocos de todos os jogadores.",
-              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
-              "status": "ai-draft"
-            },
-            "de_DE": {
-              "text": "Mehr als 128 Blöcke von allen Spielern entfernt gesehen.",
-              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
-              "status": "ai-draft"
-            },
-            "fr_FR": {
-              "text": "Vue à plus de 128 blocs de tous les joueurs.",
-              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
-              "status": "ai-draft"
-            },
-            "pl_PL": {
-              "text": "Widziany dalej niż 128 bloków od wszystkich graczy.",
-              "based_on": "e209560c30fa5314dc6fe2df7c54dff2233163d8aabfcf7ce0e4cd38136d2d92",
+              "text": "Moby z dodatków, które zostawały tam, gdzie moby z Vanilli by zniknęły, według dodatków. Wybierz dodatek, aby jego moby znikały według zasad z Vanilli. Wyszukiwanie znajdzie kolejne.",
+              "based_on": "268ca526fffaacd71b54409a68ef8092dd9acc318ce419dafb3b3030bd8103d2",
               "status": "ai-draft"
             }
           }
         },
         "tel_despawn_fixer.menu.why_lingering": {
-          "source": "Stayed 32 to 128 blocks from every player for 5 minutes.",
+          "source": "Stayed 32 to 48 blocks from every player for 5 minutes.",
           "context": {
-            "meaning": "Tooltip: why this mob type was listed.",
+            "meaning": "Tooltip: why this mob kind was listed.",
             "location": "Toggle tooltip",
             "trigger": "Hovering the switch",
             "tone": "Short fact",
@@ -715,97 +596,97 @@
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "5 minut zůstávalo 32 až 128 bloků od všech hráčů.",
-              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "text": "5 minut zůstávalo 32 až 48 bloků od všech hráčů.",
+              "based_on": "9534af8f0bf467cb334cd92b82cd3be539b77fcf6832b3605b2f38236ebf9ca2",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "Se quedó 5 minutos entre 32 y 128 bloques de todos los jugadores.",
-              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "text": "Se quedó 5 minutos entre 32 y 48 bloques de todos los jugadores.",
+              "based_on": "9534af8f0bf467cb334cd92b82cd3be539b77fcf6832b3605b2f38236ebf9ca2",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "Se quedó 5 minutos entre 32 y 128 bloques de todos los jugadores.",
-              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "text": "Se quedó 5 minutos entre 32 y 48 bloques de todos los jugadores.",
+              "based_on": "9534af8f0bf467cb334cd92b82cd3be539b77fcf6832b3605b2f38236ebf9ca2",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "Ficou 5 minutos entre 32 e 128 blocos de todos os jogadores.",
-              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "text": "Ficou 5 minutos entre 32 e 48 blocos de todos os jogadores.",
+              "based_on": "9534af8f0bf467cb334cd92b82cd3be539b77fcf6832b3605b2f38236ebf9ca2",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "Ficou 5 minutos entre 32 e 128 blocos de todos os jogadores.",
-              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "text": "Ficou 5 minutos entre 32 e 48 blocos de todos os jogadores.",
+              "based_on": "9534af8f0bf467cb334cd92b82cd3be539b77fcf6832b3605b2f38236ebf9ca2",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "5 Minuten lang 32 bis 128 Blöcke von allen Spielern entfernt geblieben.",
-              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "text": "5 Minuten lang 32 bis 48 Blöcke von allen Spielern entfernt geblieben.",
+              "based_on": "9534af8f0bf467cb334cd92b82cd3be539b77fcf6832b3605b2f38236ebf9ca2",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "Restée 5 minutes entre 32 et 128 blocs de tous les joueurs.",
-              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "text": "Restée 5 minutes entre 32 et 48 blocs de tous les joueurs.",
+              "based_on": "9534af8f0bf467cb334cd92b82cd3be539b77fcf6832b3605b2f38236ebf9ca2",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "Przez 5 minut zostawał 32–128 bloków od wszystkich graczy.",
-              "based_on": "f04dc1c9965924b982ae36a0ab9ea48d449843d788870c28265fcf0845e36819",
+              "text": "Przez 5 minut zostawał 32–48 bloków od wszystkich graczy.",
+              "based_on": "9534af8f0bf467cb334cd92b82cd3be539b77fcf6832b3605b2f38236ebf9ca2",
               "status": "ai-draft"
             }
           }
         },
         "tel_despawn_fixer.menu.empty": {
-          "source": "No add-on mobs are listed yet. Switch on the search above, save, and play near the mobs that pile up.",
+          "source": "No add-on mobs are listed yet. Start the search, then walk back to places you have been before: mobs that come back from the save, or stay close by for 5 minutes, get listed.",
           "context": {
-            "meaning": "Label in the menu when nothing is listed yet.",
-            "location": "Form label",
+            "meaning": "Main page body when nothing was flagged yet; the search button is below it.",
+            "location": "Form body",
             "trigger": "Opening the menu with an empty list",
             "tone": "Friendly UI",
             "grammar": "Two sentences",
-            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player."
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
           },
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "Zatím tu nejsou žádná stvoření z doplňků. Zapněte hledání nahoře, uložte a hrajte poblíž stvoření, kterých přibývá.",
-              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
+              "text": "Zatím tu nejsou žádná stvoření z doplňků. Spusťte hledání a vraťte se na místa, kde už jste byli: přidají se stvoření, která se vrátí z uloženého světa nebo 5 minut zůstanou poblíž.",
+              "based_on": "92b32b3de5386799d4f6f71f15d968693c6fd2c38a440381965db6a0b871d644",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "Todavía no hay criaturas de complementos en la lista. Activa la búsqueda de arriba, guarda y juega cerca de las criaturas que se acumulan.",
-              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
+              "text": "Todavía no hay criaturas de complementos en la lista. Inicia la búsqueda y vuelve a lugares donde ya estuviste: se añaden las criaturas que vuelven de la partida guardada o que se quedan cerca durante 5 minutos.",
+              "based_on": "92b32b3de5386799d4f6f71f15d968693c6fd2c38a440381965db6a0b871d644",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "Todavía no hay criaturas de complementos en la lista. Activa la búsqueda de arriba, guarda y juega cerca de las criaturas que se acumulan.",
-              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
+              "text": "Todavía no hay criaturas de complementos en la lista. Inicia la búsqueda y regresa a lugares donde ya estuviste: se agregan las criaturas que vuelven de la partida guardada o que se quedan cerca durante 5 minutos.",
+              "based_on": "92b32b3de5386799d4f6f71f15d968693c6fd2c38a440381965db6a0b871d644",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "Ainda não há criaturas de add-ons na lista. Ativa a procura acima, guarda e joga perto das criaturas que se acumulam.",
-              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
+              "text": "Ainda não há criaturas de add-ons na lista. Inicia a procura e volta a sítios onde já estiveste: entram na lista as criaturas que voltam do mundo guardado ou que ficam por perto durante 5 minutos.",
+              "based_on": "92b32b3de5386799d4f6f71f15d968693c6fd2c38a440381965db6a0b871d644",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "Ainda não há criaturas de add-ons na lista. Ative a procura acima, salve e jogue perto das criaturas que se acumulam.",
-              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
+              "text": "Ainda não há criaturas de add-ons na lista. Inicie a procura e volte a lugares onde você já esteve: entram na lista as criaturas que voltam do mundo salvo ou que ficam por perto por 5 minutos.",
+              "based_on": "92b32b3de5386799d4f6f71f15d968693c6fd2c38a440381965db6a0b871d644",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "Noch stehen keine Add-on-Kreaturen in der Liste. Schalte oben die Suche ein, speichere und spiel in der Nähe der Kreaturen, die sich ansammeln.",
-              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
+              "text": "Noch stehen keine Add-on-Kreaturen in der Liste. Starte die Suche und geh zurück an Orte, an denen du schon warst: Kreaturen, die aus dem Spielstand zurückkommen oder 5 Minuten in der Nähe bleiben, kommen in die Liste.",
+              "based_on": "92b32b3de5386799d4f6f71f15d968693c6fd2c38a440381965db6a0b871d644",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "Aucune créature d'add-on n'est encore listée. Activez la recherche ci-dessus, enregistrez et jouez près des créatures qui s'accumulent.",
-              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
+              "text": "Aucune créature d'add-on n'est encore listée. Lancez la recherche, puis retournez là où vous êtes déjà allé : les créatures qui reviennent de la sauvegarde ou restent près de vous pendant 5 minutes sont listées.",
+              "based_on": "92b32b3de5386799d4f6f71f15d968693c6fd2c38a440381965db6a0b871d644",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "Na liście nie ma jeszcze mobów z dodatków. Włącz wyszukiwanie powyżej, zapisz i graj w pobliżu mobów, których przybywa.",
-              "based_on": "fadbdeb4e74d36b7f61e5953f6166988d09841da5c081df24aa9cc93e9464689",
+              "text": "Na liście nie ma jeszcze mobów z dodatków. Uruchom wyszukiwanie i wróć w miejsca, w których już byłeś: na listę trafią moby, które wrócą z zapisu świata albo przez 5 minut zostaną w pobliżu.",
+              "based_on": "92b32b3de5386799d4f6f71f15d968693c6fd2c38a440381965db6a0b871d644",
               "status": "ai-draft"
             }
           }
@@ -918,110 +799,56 @@
             }
           }
         },
-        "tel_despawn_fixer.menu.search_tooltip": {
-          "source": "For 10 minutes, mobs from other add-ons are watched while they are loaded. Play near them: listing one can take up to 5 minutes.",
-          "context": {
-            "meaning": "Tooltip of the search switch.",
-            "location": "Toggle tooltip",
-            "trigger": "Hovering the switch",
-            "tone": "Clear UI",
-            "grammar": "Two sentences",
-            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player."
-          },
-          "placeholders": [],
-          "translations": {
-            "cs_CZ": {
-              "text": "Po 10 minut se sledují načtená stvoření z jiných doplňků. Hrajte v jejich blízkosti: než se nějaké objeví v seznamu, může to trvat až 5 minut.",
-              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
-              "status": "ai-draft"
-            },
-            "es_ES": {
-              "text": "Durante 10 minutos se vigilan las criaturas cargadas de otros complementos. Juega cerca de ellas: que aparezca una en la lista puede tardar hasta 5 minutos.",
-              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
-              "status": "ai-draft"
-            },
-            "es_MX": {
-              "text": "Durante 10 minutos se vigilan las criaturas cargadas de otros complementos. Juega cerca de ellas: que aparezca una en la lista puede tardar hasta 5 minutos.",
-              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
-              "status": "ai-draft"
-            },
-            "pt_PT": {
-              "text": "Durante 10 minutos, as criaturas carregadas de outros add-ons são observadas. Joga perto delas: uma pode demorar até 5 minutos a aparecer na lista.",
-              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
-              "status": "ai-draft"
-            },
-            "pt_BR": {
-              "text": "Durante 10 minutos, as criaturas carregadas de outros add-ons são observadas. Jogue perto delas: uma pode levar até 5 minutos para aparecer na lista.",
-              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
-              "status": "ai-draft"
-            },
-            "de_DE": {
-              "text": "10 Minuten lang werden geladene Kreaturen aus anderen Add-ons beobachtet. Spiel in ihrer Nähe: Bis eine in der Liste steht, kann es bis zu 5 Minuten dauern.",
-              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
-              "status": "ai-draft"
-            },
-            "fr_FR": {
-              "text": "Pendant 10 minutes, les créatures chargées des autres add-ons sont observées. Jouez près d'elles : une créature peut mettre jusqu'à 5 minutes à apparaître dans la liste.",
-              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
-              "status": "ai-draft"
-            },
-            "pl_PL": {
-              "text": "Przez 10 minut obserwowane są wczytane moby z innych dodatków. Graj w ich pobliżu: zanim któryś trafi na listę, może minąć do 5 minut.",
-              "based_on": "f50eb6d4d5895c635bf885b444fccc74045d84aacd6b2bb1cb6e386375160367",
-              "status": "ai-draft"
-            }
-          }
-        },
         "tel_despawn_fixer.chat.search_started": {
-          "source": "§eDespawn Fixer:§r searching for 10 minutes. Play near the mobs that pile up.",
+          "source": "§eDespawn Fixer:§r searching for 10 minutes. Walk back to places you have been before.",
           "context": {
-            "meaning": "Chat when an operator starts the search.",
+            "meaning": "Chat line when the operator starts the search.",
             "location": "Chat, operators only",
-            "trigger": "Search switched on and saved",
-            "tone": "Plain chat",
+            "trigger": "Search started",
+            "tone": "Plain informative chat",
             "grammar": "Two short sentences",
-            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player."
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
           },
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "§eDespawn Fixer:§r hledám 10 minut. Hrajte poblíž stvoření, kterých přibývá.",
-              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "text": "§eDespawn Fixer:§r hledám 10 minut. Vraťte se na místa, kde už jste byli.",
+              "based_on": "616f515db074118394a31dba7cfe0a93f78adcc8664314c63671f980b9f456ac",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "§eDespawn Fixer:§r buscando durante 10 minutos. Juega cerca de las criaturas que se acumulan.",
-              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "text": "§eDespawn Fixer:§r buscando durante 10 minutos. Vuelve a lugares donde ya estuviste.",
+              "based_on": "616f515db074118394a31dba7cfe0a93f78adcc8664314c63671f980b9f456ac",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "§eDespawn Fixer:§r buscando durante 10 minutos. Juega cerca de las criaturas que se acumulan.",
-              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "text": "§eDespawn Fixer:§r buscando durante 10 minutos. Regresa a lugares donde ya estuviste.",
+              "based_on": "616f515db074118394a31dba7cfe0a93f78adcc8664314c63671f980b9f456ac",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "§eDespawn Fixer:§r a procurar durante 10 minutos. Joga perto das criaturas que se acumulam.",
-              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "text": "§eDespawn Fixer:§r a procurar durante 10 minutos. Volta a sítios onde já estiveste.",
+              "based_on": "616f515db074118394a31dba7cfe0a93f78adcc8664314c63671f980b9f456ac",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "§eDespawn Fixer:§r procurando por 10 minutos. Jogue perto das criaturas que se acumulam.",
-              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "text": "§eDespawn Fixer:§r procurando por 10 minutos. Volte a lugares onde você já esteve.",
+              "based_on": "616f515db074118394a31dba7cfe0a93f78adcc8664314c63671f980b9f456ac",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "§eDespawn Fixer:§r Suche läuft 10 Minuten. Spiel in der Nähe der Kreaturen, die sich ansammeln.",
-              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "text": "§eDespawn Fixer:§r Suche läuft 10 Minuten. Geh zurück an Orte, an denen du schon warst.",
+              "based_on": "616f515db074118394a31dba7cfe0a93f78adcc8664314c63671f980b9f456ac",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "§eDespawn Fixer :§r recherche pendant 10 minutes. Jouez près des créatures qui s'accumulent.",
-              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "text": "§eDespawn Fixer :§r recherche pendant 10 minutes. Retournez là où vous êtes déjà allé.",
+              "based_on": "616f515db074118394a31dba7cfe0a93f78adcc8664314c63671f980b9f456ac",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "§eDespawn Fixer:§r szukam przez 10 minut. Graj w pobliżu mobów, których przybywa.",
-              "based_on": "a051ed2d31604d62db5a478b6c3fa72732cbc4bb46ddc3fc577d32a4df7d8f34",
+              "text": "§eDespawn Fixer:§r szukam przez 10 minut. Wróć w miejsca, w których już byłeś.",
+              "based_on": "616f515db074118394a31dba7cfe0a93f78adcc8664314c63671f980b9f456ac",
               "status": "ai-draft"
             }
           }
@@ -1082,6 +909,455 @@
             "pl_PL": {
               "text": "§eDespawn Fixer:§r wyszukiwanie zakończone. Nowo dodane rodzaje mobów: %s.",
               "based_on": "f4a76e496e91479b903311a1ea41bd7a4b96a847526e52900017d09321d6fc05",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.search_stop": {
+          "source": "Stop the search",
+          "context": {
+            "meaning": "Main page button that ends the running 10-minute search.",
+            "location": "Form button",
+            "trigger": "Menu while a search runs",
+            "tone": "UI button",
+            "grammar": "Verb phrase",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Zastavit hledání",
+              "based_on": "97c2a1c7557e44c0e5bde90214b9181fc1c9be5559fb9e0a7b5e1e0100078e89",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Detener la búsqueda",
+              "based_on": "97c2a1c7557e44c0e5bde90214b9181fc1c9be5559fb9e0a7b5e1e0100078e89",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Detener la búsqueda",
+              "based_on": "97c2a1c7557e44c0e5bde90214b9181fc1c9be5559fb9e0a7b5e1e0100078e89",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Parar a procura",
+              "based_on": "97c2a1c7557e44c0e5bde90214b9181fc1c9be5559fb9e0a7b5e1e0100078e89",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Parar a procura",
+              "based_on": "97c2a1c7557e44c0e5bde90214b9181fc1c9be5559fb9e0a7b5e1e0100078e89",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Suche beenden",
+              "based_on": "97c2a1c7557e44c0e5bde90214b9181fc1c9be5559fb9e0a7b5e1e0100078e89",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Arrêter la recherche",
+              "based_on": "97c2a1c7557e44c0e5bde90214b9181fc1c9be5559fb9e0a7b5e1e0100078e89",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Zatrzymaj wyszukiwanie",
+              "based_on": "97c2a1c7557e44c0e5bde90214b9181fc1c9be5559fb9e0a7b5e1e0100078e89",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.state_all": {
+          "source": "Every mob despawns",
+          "context": {
+            "meaning": "Second line of an add-on button: the add-on switch is on, so all its mobs despawn.",
+            "location": "Form button, second line",
+            "trigger": "Main page",
+            "tone": "Short status",
+            "grammar": "Short clause",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Mizí všechna stvoření",
+              "based_on": "b845ef0c59682cab6bffc4866845bfa514af2475998c15d812850eb60213f79f",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Desaparecen todas las criaturas",
+              "based_on": "b845ef0c59682cab6bffc4866845bfa514af2475998c15d812850eb60213f79f",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Desaparecen todas las criaturas",
+              "based_on": "b845ef0c59682cab6bffc4866845bfa514af2475998c15d812850eb60213f79f",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Todas as criaturas desaparecem",
+              "based_on": "b845ef0c59682cab6bffc4866845bfa514af2475998c15d812850eb60213f79f",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Todas as criaturas desaparecem",
+              "based_on": "b845ef0c59682cab6bffc4866845bfa514af2475998c15d812850eb60213f79f",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Alle Kreaturen verschwinden",
+              "based_on": "b845ef0c59682cab6bffc4866845bfa514af2475998c15d812850eb60213f79f",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Toutes les créatures disparaissent",
+              "based_on": "b845ef0c59682cab6bffc4866845bfa514af2475998c15d812850eb60213f79f",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Znikają wszystkie moby",
+              "based_on": "b845ef0c59682cab6bffc4866845bfa514af2475998c15d812850eb60213f79f",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.state_some": {
+          "source": "%s of %s listed kinds despawn",
+          "context": {
+            "meaning": "Second line of an add-on button: how many of its listed mob kinds are switched on.",
+            "location": "Form button, second line",
+            "trigger": "Main page",
+            "tone": "Short status",
+            "grammar": "Numbers first switched on, then listed",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [
+            {
+              "name": "switched_on",
+              "type": "number",
+              "meaning": "how many listed kinds are switched on"
+            },
+            {
+              "name": "listed",
+              "type": "number",
+              "meaning": "how many kinds of this add-on are listed"
+            }
+          ],
+          "translations": {
+            "cs_CZ": {
+              "text": "Mizí %s z %s druhů v seznamu",
+              "based_on": "22f5d5f531e18a01ca3b5b37f5e322f50964fa3f330b99bfc2e1a4b625317716",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Desaparecen %s de %s tipos de la lista",
+              "based_on": "22f5d5f531e18a01ca3b5b37f5e322f50964fa3f330b99bfc2e1a4b625317716",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Desaparecen %s de %s tipos de la lista",
+              "based_on": "22f5d5f531e18a01ca3b5b37f5e322f50964fa3f330b99bfc2e1a4b625317716",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Desaparecem %s de %s tipos da lista",
+              "based_on": "22f5d5f531e18a01ca3b5b37f5e322f50964fa3f330b99bfc2e1a4b625317716",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Desaparecem %s de %s tipos da lista",
+              "based_on": "22f5d5f531e18a01ca3b5b37f5e322f50964fa3f330b99bfc2e1a4b625317716",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "%s von %s gelisteten Arten verschwinden",
+              "based_on": "22f5d5f531e18a01ca3b5b37f5e322f50964fa3f330b99bfc2e1a4b625317716",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "%s espèces listées sur %s disparaissent",
+              "based_on": "22f5d5f531e18a01ca3b5b37f5e322f50964fa3f330b99bfc2e1a4b625317716",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Znika %s z %s rodzajów z listy",
+              "based_on": "22f5d5f531e18a01ca3b5b37f5e322f50964fa3f330b99bfc2e1a4b625317716",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.state_none": {
+          "source": "Nothing despawns",
+          "context": {
+            "meaning": "Second line of an add-on button: none of its mobs is switched on.",
+            "location": "Form button, second line",
+            "trigger": "Main page",
+            "tone": "Short status",
+            "grammar": "Short clause",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Nic nemizí",
+              "based_on": "57f2b3e4449328e660e51b6c8ff32dca0bf56e07c072305463ec11df23334704",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "No desaparece nada",
+              "based_on": "57f2b3e4449328e660e51b6c8ff32dca0bf56e07c072305463ec11df23334704",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "No desaparece nada",
+              "based_on": "57f2b3e4449328e660e51b6c8ff32dca0bf56e07c072305463ec11df23334704",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Nada desaparece",
+              "based_on": "57f2b3e4449328e660e51b6c8ff32dca0bf56e07c072305463ec11df23334704",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Nada desaparece",
+              "based_on": "57f2b3e4449328e660e51b6c8ff32dca0bf56e07c072305463ec11df23334704",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Nichts verschwindet",
+              "based_on": "57f2b3e4449328e660e51b6c8ff32dca0bf56e07c072305463ec11df23334704",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Rien ne disparaît",
+              "based_on": "57f2b3e4449328e660e51b6c8ff32dca0bf56e07c072305463ec11df23334704",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Nic nie znika",
+              "based_on": "57f2b3e4449328e660e51b6c8ff32dca0bf56e07c072305463ec11df23334704",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.addon_all": {
+          "source": "Every mob of %s",
+          "context": {
+            "meaning": "Switch at the top of an add-on page: all mob kinds of the add-on despawn, also kinds not met yet.",
+            "location": "Form toggle label",
+            "trigger": "Add-on page",
+            "tone": "Label",
+            "grammar": "Noun phrase with the add-on name",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [
+            {
+              "name": "addon_name",
+              "type": "string",
+              "meaning": "addon_name: the add-on's brand name or namespace, e.g. Towers & Dungeons; never translated"
+            }
+          ],
+          "translations": {
+            "cs_CZ": {
+              "text": "Všechna stvoření z doplňku %s",
+              "based_on": "7fef97465c867ed474e7edfeb293f67040a6f13069beff22c5fc1a045a27e8fb",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Todas las criaturas de %s",
+              "based_on": "7fef97465c867ed474e7edfeb293f67040a6f13069beff22c5fc1a045a27e8fb",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Todas las criaturas de %s",
+              "based_on": "7fef97465c867ed474e7edfeb293f67040a6f13069beff22c5fc1a045a27e8fb",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Todas as criaturas de %s",
+              "based_on": "7fef97465c867ed474e7edfeb293f67040a6f13069beff22c5fc1a045a27e8fb",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Todas as criaturas de %s",
+              "based_on": "7fef97465c867ed474e7edfeb293f67040a6f13069beff22c5fc1a045a27e8fb",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Alle Kreaturen aus %s",
+              "based_on": "7fef97465c867ed474e7edfeb293f67040a6f13069beff22c5fc1a045a27e8fb",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Toutes les créatures de %s",
+              "based_on": "7fef97465c867ed474e7edfeb293f67040a6f13069beff22c5fc1a045a27e8fb",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Wszystkie moby z dodatku %s",
+              "based_on": "7fef97465c867ed474e7edfeb293f67040a6f13069beff22c5fc1a045a27e8fb",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.addon_all_tooltip": {
+          "source": "Also kinds not met yet, bosses and dungeon guards included: they despawn when every player is far away. Named, tamed, leashed and ridden mobs always stay.",
+          "context": {
+            "meaning": "Tooltip warning of the add-on switch.",
+            "location": "Toggle tooltip",
+            "trigger": "Hovering the add-on switch",
+            "tone": "Clear warning",
+            "grammar": "Two sentences",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Také druhy, které jste ještě nepotkali, včetně bossů a strážců kobek: zmizí, když jsou všichni hráči daleko. Pojmenovaná, ochočená a uvázaná stvoření a stvoření s jezdcem zůstávají vždy.",
+              "based_on": "427801e13a761386ea427a6f8e4e6b8439346f8f7db7cf440c1e760193999dcb",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "También los tipos que aún no has visto, incluidos jefes y guardianes de mazmorras: desaparecen cuando todos los jugadores están lejos. Las criaturas con nombre, domesticadas, atadas con correa o montadas se quedan siempre.",
+              "based_on": "427801e13a761386ea427a6f8e4e6b8439346f8f7db7cf440c1e760193999dcb",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "También los tipos que aún no has visto, incluidos jefes y guardianes de mazmorras: desaparecen cuando todos los jugadores están lejos. Las criaturas con nombre, domesticadas, atadas con correa o montadas se quedan siempre.",
+              "based_on": "427801e13a761386ea427a6f8e4e6b8439346f8f7db7cf440c1e760193999dcb",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Também os tipos que ainda não viste, incluindo chefes e guardas de masmorras: desaparecem quando todos os jogadores estão longe. As criaturas com nome, domesticadas, presas por trela ou montadas ficam sempre.",
+              "based_on": "427801e13a761386ea427a6f8e4e6b8439346f8f7db7cf440c1e760193999dcb",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Também os tipos que você ainda não viu, incluindo chefes e guardas de masmorras: eles desaparecem quando todos os jogadores estão longe. Criaturas com nome, domesticadas, presas na guia ou montadas ficam sempre.",
+              "based_on": "427801e13a761386ea427a6f8e4e6b8439346f8f7db7cf440c1e760193999dcb",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Auch Arten, denen du noch nicht begegnet bist, Bosse und Dungeon-Wächter eingeschlossen: Sie verschwinden, wenn alle Spieler weit weg sind. Benannte, gezähmte, angeleinte und gerittene Kreaturen bleiben immer.",
+              "based_on": "427801e13a761386ea427a6f8e4e6b8439346f8f7db7cf440c1e760193999dcb",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Aussi les espèces pas encore rencontrées, boss et gardiens de donjon compris : elles disparaissent quand tous les joueurs sont loin. Les créatures nommées, apprivoisées, tenues en laisse ou montées restent toujours.",
+              "based_on": "427801e13a761386ea427a6f8e4e6b8439346f8f7db7cf440c1e760193999dcb",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Także rodzaje, których jeszcze nie spotkałeś, w tym bossowie i strażnicy lochów: znikają, gdy wszyscy gracze są daleko. Nazwane, oswojone, uwiązane na smyczy i dosiadane moby zostają zawsze.",
+              "based_on": "427801e13a761386ea427a6f8e4e6b8439346f8f7db7cf440c1e760193999dcb",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.rules": {
+          "source": "Switched on, mobs despawn by the vanilla rules: at once beyond 128 blocks from every player, now and then beyond 32. Named, tamed and leashed mobs always stay. Or switch kinds one by one:",
+          "context": {
+            "meaning": "Text on an add-on page between the add-on switch and the switches for single mob kinds.",
+            "location": "Form label",
+            "trigger": "Add-on page",
+            "tone": "Clear, friendly UI",
+            "grammar": "Short paragraph ending with a lead-in to the list",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Zapnutá stvoření mizí podle pravidel základní hry: hned dál než 128 bloků od všech hráčů a občas dál než 32. Pojmenovaná, ochočená a uvázaná stvoření zůstávají vždy. Nebo zapínejte druhy jednotlivě:",
+              "based_on": "4e3b88282f097966e1a6da367fe4a06d81742bf8874fecb404b6f06283199eb5",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Activadas, las criaturas desaparecen según las reglas de Vanilla: al instante a más de 128 bloques de todos los jugadores y de vez en cuando a más de 32. Las criaturas con nombre, domesticadas o atadas con correa se quedan siempre. O activa los tipos uno a uno:",
+              "based_on": "4e3b88282f097966e1a6da367fe4a06d81742bf8874fecb404b6f06283199eb5",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Activadas, las criaturas desaparecen según las reglas de Vanilla: al instante a más de 128 bloques de todos los jugadores y de vez en cuando a más de 32. Las criaturas con nombre, domesticadas o atadas con correa se quedan siempre. O activa los tipos uno por uno:",
+              "based_on": "4e3b88282f097966e1a6da367fe4a06d81742bf8874fecb404b6f06283199eb5",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Ativadas, as criaturas desaparecem segundo as regras do Vanilla: logo a mais de 128 blocos de todos os jogadores e de vez em quando a mais de 32. As criaturas com nome, domesticadas ou presas por trela ficam sempre. Ou ativa os tipos um a um:",
+              "based_on": "4e3b88282f097966e1a6da367fe4a06d81742bf8874fecb404b6f06283199eb5",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Ativadas, as criaturas desaparecem pelas regras do Vanilla: na hora a mais de 128 blocos de todos os jogadores e de vez em quando a mais de 32. Criaturas com nome, domesticadas ou presas na guia ficam sempre. Ou ative os tipos um por um:",
+              "based_on": "4e3b88282f097966e1a6da367fe4a06d81742bf8874fecb404b6f06283199eb5",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Eingeschaltet verschwinden Kreaturen nach den Vanilla-Regeln: sofort weiter als 128 Blöcke von allen Spielern entfernt, ab und zu schon ab 32. Benannte, gezähmte und angeleinte Kreaturen bleiben immer. Oder schalte Arten einzeln:",
+              "based_on": "4e3b88282f097966e1a6da367fe4a06d81742bf8874fecb404b6f06283199eb5",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Activées, les créatures disparaissent selon les règles de Vanilla : aussitôt à plus de 128 blocs de tous les joueurs, et de temps en temps à plus de 32. Les créatures nommées, apprivoisées ou tenues en laisse restent toujours. Ou activez les espèces une par une :",
+              "based_on": "4e3b88282f097966e1a6da367fe4a06d81742bf8874fecb404b6f06283199eb5",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Po włączeniu moby znikają według zasad z Vanilli: od razu dalej niż 128 bloków od wszystkich graczy i od czasu do czasu dalej niż 32. Nazwane, oswojone i uwiązane na smyczy moby zostają zawsze. Albo włączaj rodzaje pojedynczo:",
+              "based_on": "4e3b88282f097966e1a6da367fe4a06d81742bf8874fecb404b6f06283199eb5",
+              "status": "ai-draft"
+            }
+          }
+        },
+        "tel_despawn_fixer.menu.why_saved": {
+          "source": "Came back from the save after its area was unloaded.",
+          "context": {
+            "meaning": "Tooltip: why this mob kind was listed. Vanilla mobs despawn before their area is saved, these returned.",
+            "location": "Toggle tooltip",
+            "trigger": "Hovering the switch",
+            "tone": "Short fact",
+            "grammar": "Sentence without subject or with the mob as subject",
+            "constraints": "Preserve the brand Despawn Fixer, colour codes, numbers and placeholder order. No assumed gender of the player or of the mob name: refer to it as a creature/mob where grammar needs a gender."
+          },
+          "placeholders": [],
+          "translations": {
+            "cs_CZ": {
+              "text": "Vrátilo se z uloženého světa poté, co se jeho okolí přestalo načítat.",
+              "based_on": "2b645b8add8e420aa2f76ad93bd653e86c62bdb2ade2cd076bf4187284d7f916",
+              "status": "ai-draft"
+            },
+            "es_ES": {
+              "text": "Volvió de la partida guardada después de que su zona se descargara.",
+              "based_on": "2b645b8add8e420aa2f76ad93bd653e86c62bdb2ade2cd076bf4187284d7f916",
+              "status": "ai-draft"
+            },
+            "es_MX": {
+              "text": "Volvió de la partida guardada después de que su zona se descargara.",
+              "based_on": "2b645b8add8e420aa2f76ad93bd653e86c62bdb2ade2cd076bf4187284d7f916",
+              "status": "ai-draft"
+            },
+            "pt_PT": {
+              "text": "Voltou do mundo guardado depois de a sua zona ser descarregada.",
+              "based_on": "2b645b8add8e420aa2f76ad93bd653e86c62bdb2ade2cd076bf4187284d7f916",
+              "status": "ai-draft"
+            },
+            "pt_BR": {
+              "text": "Voltou do mundo salvo depois que a área dela foi descarregada.",
+              "based_on": "2b645b8add8e420aa2f76ad93bd653e86c62bdb2ade2cd076bf4187284d7f916",
+              "status": "ai-draft"
+            },
+            "de_DE": {
+              "text": "Kam aus dem Spielstand zurück, nachdem seine Gegend entladen wurde.",
+              "based_on": "2b645b8add8e420aa2f76ad93bd653e86c62bdb2ade2cd076bf4187284d7f916",
+              "status": "ai-draft"
+            },
+            "fr_FR": {
+              "text": "Revenue de la sauvegarde après le déchargement de sa zone.",
+              "based_on": "2b645b8add8e420aa2f76ad93bd653e86c62bdb2ade2cd076bf4187284d7f916",
+              "status": "ai-draft"
+            },
+            "pl_PL": {
+              "text": "Wrócił z zapisu świata po wyładowaniu jego okolicy.",
+              "based_on": "2b645b8add8e420aa2f76ad93bd653e86c62bdb2ade2cd076bf4187284d7f916",
               "status": "ai-draft"
             }
           }

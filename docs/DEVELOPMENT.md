@@ -8,34 +8,44 @@ Some Marketplace add-on mobs never despawn: no `minecraft:despawn`, or a `despaw
 encrypted, so they cannot be read or overridden; this pack works only from what scripts see.
 
 ## Detection (`scripts/scanner.js`, `scripts/rules.js`)
-- Only during a search: the menu's switch starts it for 12000 ticks (10 minutes; owner: a one-time setup, nothing runs
-  all game); switching it off or leaving the world ends it. Not a one-shot scan on use: a snapshot only sees mobs past
-  128 blocks and misses the ones lingering at 32-128.
-- While searching, every 20 ticks one `system.runJob` walks the loaded entities of each dimension: one `getEntities` per
-  step, 24 entities per step. Every `minecraft:` type and our own are excluded in the query (`EntityTypes.getAll()` at
-  world load); listed types are skipped.
-- A candidate has `minecraft:movement` and `minecraft:health` and no `minecraft:projectile` (cached per type): furniture,
-  effects and projectiles of other add-ons drop out.
+- Only during a search: the menu's button starts it for 12000 ticks (10 minutes; owner: a one-time setup, nothing runs
+  all game); the button again or leaving the world ends it.
+- Evidence "saved": `world.afterEvents.entitySpawn` with cause `Loaded`, subscribed only while searching. Vanilla removes a
+  despawnable mob at the simulation edge, so it never comes back from the save; 2 different mobs of a type that do list it.
+  Mobs the game marks persistent (bred, fed; hidden from scripts) also come back: they may be listed, the owner decides.
+  Loads at world start are not seen (a search never survives a reload); a vanilla-rule mob saved at quit in a chunk that
+  never ticked afterwards can come back once, hence 2.
+- Evidence "lingering": every 20 ticks one `system.runJob` walks the loaded add-on entities (one `getEntities` per
+  dimension with every `minecraft:` and own type in `excludeTypes`); 6000 ticks in a row at 32-48 blocks from every player
+  lists a type (a vanilla mob survives that with ~0.1 %). Only up to 48: with simulation distance 4 a mob farther out can
+  sit in a loaded chunk that does not tick, where vanilla mobs do not despawn either.
+- "Seen past 128 blocks" is no evidence: `getEntities` returns mobs in loaded chunks past simulation distance [in game:
+  Naturalist (`sf_nba`) animals were seen there and never saved]. `loadStore` drops such 0.1.0-test entries unless on.
+- A candidate has `minecraft:movement` and `minecraft:health` and no `minecraft:projectile` (cached per type).
 - Kept like vanilla, never counted or removed: name tag, tamed (`tameable`, `tamemount`, `is_tamed`), leashed or once seen
-  leashed (entity property `tel_despawn_fixer:leashed`), riding or ridden. Checked only beyond 32 blocks.
-- Evidence for a type: one mob past 128 blocks from every player in its dimension in 5 scans in a row, or 6000 ticks in a row
-  at 32-128 blocks (a vanilla mob survives that with ~0.1 %). No player in the dimension counts as past 128.
-- Flagged types live in the world property `tel_despawn_fixer:types` as `{ typeId: { on, why } }`. Known add-ons
-  (`scripts/known.js`) start on; others off. Operators get one chat line per newly flagged type.
+  leashed (entity property `tel_despawn_fixer:leashed`), riding or ridden. Checked beyond 32 blocks and on load.
+- World properties: `tel_despawn_fixer:types` `{ typeId: { on, why: "saved" | "lingering" } }`, `tel_despawn_fixer:addons`
+  `{ namespace: true }` for add-ons switched on whole. Known add-ons (`scripts/known.js`) start on; others off. Operators
+  get one chat line per newly flagged type.
 
 ## Despawn rules for switched-on types
-Only while a type is on: every 100 ticks a job queries each switched-on type per dimension (`getEntities({ type })`).
+Only while a type is on: every 100 ticks a job queries each switched-on type per dimension (`getEntities({ type })`; a
+query weighs 4 entities in the 24-per-step budget). An add-on switched on whole adds every type of its namespace from
+`EntityTypes.getAll()`; those unlisted types must also have a `minecraft:navigation.*` component, so markers, spawners
+and chests of the add-on stay (its bosses do not).
 Vanilla `despawn_from_distance`: past 128 removed at once; 32-128 after 600 ticks a 1/800 roll per tick (per scan
 `1 - (1 - 1/800)^ticks`); within 32 never, timer reset. `entity.remove()`: no drops, no death.
 Not copied: vanilla's removal at the simulation edge (the script sees loaded mobs only). Unloaded mobs wait until loaded.
 
 ## Menu (`scripts/menu.js`)
-Despawn Tool `onUse` -> page-turn sound -> operators get a `ModalFormData`: the search toggle, then one toggle per flagged type
-(`entity.<id>.name` from the other add-on's own lang, add-on name or namespace, tooltip = evidence). No icons: modal forms
-cannot show them (owner chose toggles over an icon list, 2026-12-26). Toggles are read by type from `formValues`.
+Despawn Tool `onUse` -> page-turn sound -> operators get an `ActionFormData` main page: the search button (start/stop),
+then one button per add-on with a listed type, second line its state (all / n of m / none). An add-on opens a
+`ModalFormData`: "Every mob of <add-on>" (tooltip warns about bosses), the rules label, one toggle per listed type
+(`entity.<id>.name` from the other add-on's own lang, tooltip = evidence). The add-on switch on turns every listed type on;
+Save returns to the main page. Forms cannot mix buttons and toggles, hence two pages; no icons (owner chose toggles,
+2026-12-26; add-on grouping 2026-12-28). Toggles are read by type from `formValues`.
 
 ## Open checks in game
-- `getEntities` and entities in loaded chunks beyond simulation distance: if the engine returns them, they count as evidence
-  only when vanilla mobs there are gone too (the rule assumes they are).
+- `entitySpawn` cause `Loaded` fires for mobs of chunks loaded by walking back (assumed; documented for loads).
 - `formValues` slots for labels (read by type, so either way works).
 - Cost with many loaded add-on entities on the tablet (`.\mods diag`).

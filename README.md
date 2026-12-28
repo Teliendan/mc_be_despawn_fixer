@@ -6,11 +6,12 @@ Some add-on mobs never despawn: they pile up in caves around your base and take 
 
 ## Features
 
-- **Finds the mobs that stay:** switch on the search in the Despawn Tool and play near the mobs that pile up. For 10 minutes the add-on watches loaded mobs from other add-ons. A kind of mob is listed when one stays more than 128 blocks from every player, or stays 32 to 128 blocks away for 5 minutes, where a vanilla mob would have despawned. Operators get a chat message for each kind it lists.
-- **Despawn Tool:** use it to start the search and to open the list, one switch per listed kind with the add-on it comes from. Switch a kind on and press Save. Usually a one-time setup per world. Only operators can use it. Every operator gets one the first time they join; if you lose it, craft a new one from a bone above any planks.
+- **Finds the mobs that stay:** start the search in the Despawn Tool and walk back to places you have been before. For 10 minutes the add-on watches mobs from other add-ons. A kind of mob is listed when its mobs come back from the save after their area was unloaded, or when one stays close by for 5 minutes. Vanilla mobs would have despawned in both cases. Operators get a chat message for each kind it lists.
+- **Despawn Tool:** use it to start the search and to open the list, sorted by add-on. Pick an add-on, then switch on every mob of it at once, or switch its kinds one by one, and press Save. Usually a one-time setup per world. Only operators can use it. Every operator gets one the first time they join; if you lose it, craft a new one from a bone above any planks.
 - **Vanilla despawn rules:** mobs of a switched-on kind despawn at once more than 128 blocks from every player, and now and then once they have been more than 32 blocks away for 30 seconds. They drop nothing when they despawn.
 - **Your mobs are safe:** named, tamed and leashed mobs, and mobs riding or being ridden, always stay. A name tag keeps any single mob.
 - **Known add-ons:** listed mobs from Towers & Dungeons start switched on; mobs from other add-ons start off until you switch them on.
+- **Whole add-ons:** one switch makes every mob of an add-on despawn, including kinds you have not met yet. Entities that do not move on their own, such as markers and dungeon fixtures, are left out.
 - **Light on your device:** the search runs only for its 10 minutes; afterwards only the switched-on kinds are looked up, every 5 seconds.
 - **Leaves vanilla alone:** Minecraft's own mobs and the other add-ons' files are never touched.
 - **Vibrant Visuals:** the Despawn Tool in your hand shows the grain of oak planks, a bone-like planchette and a glassy lens.
@@ -27,7 +28,7 @@ Requirements: needs Minecraft Bedrock 1.26.70 or newer (tested on 1.26.70). No e
 ## Known issues
 
 - Mobs in areas no player is near are not checked: they stay until someone comes close enough to load the area again.
-- An add-on's boss, guard or quest mob can be listed too. Leave its kind switched off, or give the mob a name with a name tag.
+- An add-on's boss, guard or quest mob can be listed too, and the switch for a whole add-on includes them. Leave such kinds switched off, or give the mob a name with a name tag.
 
 ## Feedback
 

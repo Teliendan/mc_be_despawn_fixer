@@ -5,7 +5,7 @@
     "evidence": [
       {
         "path": "despawn_fixer_bp/scripts/scanner.js",
-        "sha256": "0394331b42349c146505f2802d7e5090a343db1f42583c2e4c79a778d45e1f8d"
+        "sha256": "1ceef346e2241dcaef386f9da049e5f7040fa4be9576d66eef0b44d36cd81ebe"
       }
     ],
     "text": "Mobs in areas no player is near are not checked: they stay until someone comes close enough to load the area again, then they are listed or despawn."
@@ -15,14 +15,14 @@
     "id": "tel_despawn_fixer:despawn_tool/boss",
     "evidence": [
       {
-        "path": "despawn_fixer_bp/scripts/scanner.js",
-        "sha256": "0394331b42349c146505f2802d7e5090a343db1f42583c2e4c79a778d45e1f8d"
+        "path": "despawn_fixer_bp/scripts/store.js",
+        "sha256": "23620b81dd2050b3f8babe5a00891045bdc8e579117aeac8c5d25728036e8640"
       },
       {
         "path": "despawn_fixer_bp/scripts/menu.js",
-        "sha256": "41927c3951b177ef372ea23bc5a7aa5dccf5c566c81bca3a9291fd698604c942"
+        "sha256": "e75ef58b8fb1424ecebcaf4dade9058394126952486a16d9c651c751b1f1268b"
       }
     ],
-    "text": "An add-on's boss, guard or quest mob can be listed too. Leave its kind switched off, or give the mob a name with a name tag so it always stays."
+    "text": "An add-on's boss, guard or quest mob can be listed too, and the switch for every mob of an add-on includes them. Leave such kinds switched off, or give the mob a name with a name tag so it always stays."
   }
 ]
